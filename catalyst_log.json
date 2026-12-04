@@ -1,0 +1,2608 @@
+{
+ "version": 1,
+ "note": "append-only catalyst log; research only, never orders",
+ "items": [
+  {
+   "id": "e9a7b69eb3c944df",
+   "first_seen_utc": "2026-12-04T19:41:11Z",
+   "last_seen_utc": "2026-12-04",
+   "source": "google_news",
+   "sources": [
+    "google_news"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbURmdGU3cTBXTVV5RV9Pa1NxUm5sS3A5VThveU1JNjJBcFlwZUhjb0dJOGE3dHRvdl9DM09NRk9yczFWY3lnbkxKajBHRmtDZm1FY1NzcS1RZ2tWWmtvUG9FaHYxVlhjdEZmLWJ0RHplRk5ZdUFMNzdjWXF5MmhlSnM4Z3RmVEJxWWlKdXVXU05IRnJfZ1NNTnQwVXJmRUx0ZWV4cGtBSG9sZ2FX?oc=5",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbURmdGU3cTBXTVV5RV9Pa1NxUm5sS3A5VThveU1JNjJBcFlwZUhjb0dJOGE3dHRvdl9DM09NRk9yczFWY3lnbkxKajBHRmtDZm1FY1NzcS1RZ2tWWmtvUG9FaHYxVlhjdEZmLWJ0RHplRk5ZdUFMNzdjWXF5MmhlSnM4Z3RmVEJxWWlKdXVXU05IRnJfZ1NNTnQwVXJmRUx0ZWV4cGtBSG9sZ2FX?oc=5"
+   ],
+   "headline": "Green Packet proposes to dispose of entire 20% stake in eMedAsia for RM20 million",
+   "published": "2026-12-03T13:55:25Z",
+   "type": "deal_premium",
+   "tag": null,
+   "company_name": "Green Packet Bhd",
+   "code": "0082",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": 20.0,
+   "shares_m": null,
+   "deal_value_rm_m": 20.0,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.015,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "stake deal but no price per share in the text",
+   "status": "new",
+   "raw_snippet": "Green Packet proposes to dispose of entire 20% stake in eMedAsia for RM20 million",
+   "rank_inputs": {
+    "type_weight": 4,
+    "size_kind": "deal_value_rm_m",
+    "size_value": 20.0,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "ba48fa985b1bf67c",
+   "first_seen_utc": "2026-12-04T19:41:11Z",
+   "last_seen_utc": "2026-12-04",
+   "source": "klse_screener",
+   "sources": [
+    "klse_screener"
+   ],
+   "url": "https://www.klsescreener.com/v2/announcements/view/11715747",
+   "urls": [
+    "https://www.klsescreener.com/v2/announcements/view/11715747"
+   ],
+   "headline": "Changes in Sub. S-hldr's Int (Section 138 of CA 2016) - KUMPULAN WANG PERSARAAN (DIPERBADANKAN) [KWAP]",
+   "published": "2026-12-04T10:47:00Z",
+   "type": "fund_or_shariah",
+   "tag": "fund_buying",
+   "company_name": "Telekom Malaysia Bhd",
+   "code": "4863",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 7.48,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "big fund ACQUIRED shares (KLSE s138 notice), holding after 1.228%",
+   "status": "new",
+   "raw_snippet": "Changes in Sub. S-hldr's Int (Section 138 of CA 2016) TELEKOM MALAYSIA BERHAD Particulars of substantial Securities Holder Name KUMPULAN WANG PERSARAAN (DIPERBADANKAN) [KWAP] Address Level 36, Integra Tower The Intermark 348 Jalan Tun Razak Kuala lumpur 50400 Wilayah Persekutuan Malaysia. Company No",
+   "rank_inputs": {
+    "type_weight": 1,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "e0c450538b609dbf",
+   "first_seen_utc": "2026-12-03T13:18:00Z",
+   "last_seen_utc": "2026-12-03",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/12/03/vestland-bags-rm175-million-contract-for-kelantan-river-basin-project/?utm_source=rss&utm_medium=rss&utm_campaign=vestland-bags-rm175-million-contract-for-kelantan-river-basin-project",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/12/03/vestland-bags-rm175-million-contract-for-kelantan-river-basin-project/?utm_source=rss&utm_medium=rss&utm_campaign=vestland-bags-rm175-million-contract-for-kelantan-river-basin-project"
+   ],
+   "headline": "Vestland Bags RM175 Million Contract For Kelantan River Basin Project",
+   "published": "2026-12-03T09:22:20Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "Vestland Bhd",
+   "code": "0273",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 175.0,
+   "last_close_rm": 0.86,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM175m",
+   "status": "ongoing",
+   "raw_snippet": "Vestland Bhd has secured a RM175.16 million contract from Johnson Fluid Engineering Sdn Bhd to undertake retaining wall construction and associated works for an integrated river basin development project in Kelantan. The construction group said its indirect wholly owned subsidiary had accepted a let",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 175.0,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "82c894c1c6b2e37a",
+   "first_seen_utc": "2026-12-02T08:53:13Z",
+   "last_seen_utc": "2026-12-04",
+   "source": "klse_screener",
+   "sources": [
+    "klse_screener",
+    "google_news"
+   ],
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714569",
+   "urls": [
+    "https://www.klsescreener.com/v2/announcements/view/11714569",
+    "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcE1aV056TzI3TlJKQkZIRXZ5ZFBJQXVYSHFuT2xoZzZJaFdIY0pQejhERmpzZkJuNGdDWFBYNHEwaFRia0VWcG5vOHFJZEx3dzA4ZlVlUU41WHJ0LVlaa0RkREhMQWtfQXJqYjFzNlhodXoyTklOUjM0cUZib2NWVUVrVUVMVDBlUmlBc0tfWkxPUFpQQTczbXlCYTJGR3BpTGd4ZXVLaEZKRUpmMjgzdXZhaXRDbXQ2WkMwMGYtSTF6Sm8?oc=5",
+    "https://www.klsescreener.com/v2/announcements/view/11715271",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51SFUyNDBnZm1wUkhYZWVERzJQcjExYXBGQjAwV2JocXRtZVl2R3g4QXhjZEptWFhFaVU5cDQxODUyWlJYSWtuQk9FTi1YTnQx?oc=5"
+   ],
+   "headline": "TAKE-OVERS & MERGERS (PARAGRAPH/RULE 9.19 (47A))",
+   "published": "2026-12-02T02:03:00Z",
+   "type": "offer",
+   "tag": null,
+   "company_name": "United Malacca Bhd",
+   "code": "2593",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 6.1,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "offer language",
+   "status": "ongoing",
+   "raw_snippet": "TAKE-OVERS & MERGERS (PARAGRAPH/RULE 9.19 (47A)) Description UNITED MALACCA BERHAD (\"UMB\") UNCONDITIONAL MANDATORY TAKE-OVER OFFER (\"OFFER\") DISCLOSURE OF DEALINGS IN ACCORDANCE WITH PARAGRAPH 19.05(1) OF THE RULES ON TAKE-OVERS, MERGERS AND COMPULSORY ACQUISITIONS Unless otherwise defined, the abbr",
+   "rank_inputs": {
+    "type_weight": 5,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "0979245f4f4e6ecd",
+   "first_seen_utc": "2026-12-02T08:53:13Z",
+   "last_seen_utc": "2026-12-02",
+   "source": "klse_screener",
+   "sources": [
+    "klse_screener"
+   ],
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714583",
+   "urls": [
+    "https://www.klsescreener.com/v2/announcements/view/11714583"
+   ],
+   "headline": "Changes in Sub. S-hldr's Int (Section 138 of CA 2016) - EMPLOYEES PROVIDENT FUND BOARD",
+   "published": "2026-12-02T05:05:00Z",
+   "type": "fund_or_shariah",
+   "tag": "fund_buying",
+   "company_name": "Frontken Corporation Bhd",
+   "code": "0128",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 4.58,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "big fund ACQUIRED shares (KLSE s138 notice)",
+   "status": "ongoing",
+   "raw_snippet": "Changes in Sub. S-hldr's Int (Section 138 of CA 2016) FRONTKEN CORPORATION BERHAD Particulars of substantial Securities Holder Name EMPLOYEES PROVIDENT FUND BOARD Address 5TH FLOOR EPF TOWER NO.1 PERSIARAN KWASA UTAMA SHAH ALAM 40150 Selangor Malaysia. Company No. EPF ACT 1991 Nationality/Country of",
+   "rank_inputs": {
+    "type_weight": 1,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "c355fcf5c665895c",
+   "first_seen_utc": "2026-12-01T00:00:38Z",
+   "last_seen_utc": "2026-12-01",
+   "source": "klse_screener",
+   "sources": [
+    "klse_screener"
+   ],
+   "url": "https://www.klsescreener.com/v2/announcements/view/11714095",
+   "urls": [
+    "https://www.klsescreener.com/v2/announcements/view/11714095",
+    "https://www.klsescreener.com/v2/announcements/view/11714098"
+   ],
+   "headline": "Changes in Sub. S-hldr's Int (Section 138 of CA 2016) - PERMODALAN NASIONAL BERHAD",
+   "published": "2026-11-30T11:08:00Z",
+   "type": "fund_or_shariah",
+   "tag": "fund_buying",
+   "company_name": "PROLINTAS INFRA BUSINESS TRUST",
+   "code": null,
+   "on_shariah_list": false,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": null,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "big fund ACQUIRED shares (KLSE s138 notice), holding after 0%",
+   "status": "ongoing",
+   "raw_snippet": "Changes in Sub. S-hldr's Int (Section 138 of CA 2016) PROLINTAS INFRA BUSINESS TRUST Particulars of substantial Securities Holder Name PERMODALAN NASIONAL BERHAD Address Level 91, Menara Merdeka Maybank Presint Merdeka 118 Kuala Lumpur 50118 Wilayah Persekutuan Malaysia. Company No. 197801001190 (38",
+   "rank_inputs": {
+    "type_weight": 1,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "unmatched: best 5183 0.48"
+  },
+  {
+   "id": "6097fd6352377ccf",
+   "first_seen_utc": "2026-12-01T00:00:38Z",
+   "last_seen_utc": "2026-12-01",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/30/awc-starts-fy27-strong-with-net-profit-jumping-41-8-to-rm5-8-million/?utm_source=rss&utm_medium=rss&utm_campaign=awc-starts-fy27-strong-with-net-profit-jumping-41-8-to-rm5-8-million",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/30/awc-starts-fy27-strong-with-net-profit-jumping-41-8-to-rm5-8-million/?utm_source=rss&utm_medium=rss&utm_campaign=awc-starts-fy27-strong-with-net-profit-jumping-41-8-to-rm5-8-million"
+   ],
+   "headline": "AWC Starts FY27 Strong With Net Profit Jumping 41.8% To RM5.8 Million",
+   "published": "2026-11-30T11:01:26Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "AWC Bhd",
+   "code": "7579",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.665,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "results jump, 41.8% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "AWC Bhd made a strong start to its new financial year, with net profit climbing 41.8% year-on-year (YoY) to RM5.8 million for the first quarter ended Sept 30, 2026 (1Q27), from RM4.1 million previously, fuelled by robust engineering contributions and improved facilities management profitability. Rev",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "exact"
+  },
+  {
+   "id": "4f4d29eae206fcf7",
+   "first_seen_utc": "2026-12-01T00:00:38Z",
+   "last_seen_utc": "2026-12-01",
+   "source": "thesun",
+   "sources": [
+    "thesun"
+   ],
+   "url": "https://thesun.my/business/kinergys-9m-patami-rises-29-2-as-order-book-expands-to-rm1-39b/",
+   "urls": [
+    "https://thesun.my/business/kinergys-9m-patami-rises-29-2-as-order-book-expands-to-rm1-39b/"
+   ],
+   "headline": "Kinergy’s 9M PATAMI rises 29.2% as order book expands to RM1.39b",
+   "published": "2026-11-30T09:47:45Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "Kinergy Advancement Bhd",
+   "code": "0193",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 1390.0,
+   "last_close_rm": 0.37,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM1390m",
+   "status": "ongoing",
+   "raw_snippet": "The group is positioning itself to tap growing demand for reliable power supply from data centres and energy-intensive industries, with its secured order book reaching RM1.39 billion and tender pipeline expanding to RM4.42 billion.",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 1390.0,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "40adf063b62fd067",
+   "first_seen_utc": "2026-12-01T00:00:38Z",
+   "last_seen_utc": "2026-12-02",
+   "source": "google_news",
+   "sources": [
+    "google_news",
+    "malaymail"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM1FsZWdFYzhtZzVsdUN4cEpNRHpGSzNGQmxmejZjaVV3N2VTWHRrNGthX3pmQUpNdHZ2VnNmb3NGUDZUWlROcXlSUzNFR2RVRXd2bVc4bmtsMDN2RmF2OUtVbUxoR21lRnJTclpBZVYxb3o1d0RPM2hHRVB1ZnRKaGRxNUU5R0tGTzBMaXZfWkhtTlNtOUQ1S1lfVQ?oc=5",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxOM1FsZWdFYzhtZzVsdUN4cEpNRHpGSzNGQmxmejZjaVV3N2VTWHRrNGthX3pmQUpNdHZ2VnNmb3NGUDZUWlROcXlSUzNFR2RVRXd2bVc4bmtsMDN2RmF2OUtVbUxoR21lRnJTclpBZVYxb3o1d0RPM2hHRVB1ZnRKaGRxNUU5R0tGTzBMaXZfWkhtTlNtOUQ1S1lfVQ?oc=5",
+    "https://www.malaymail.com/news/money/2026/11/30/sweet-turnaround-msm-malaysia-returns-to-profit-despite-15pc-revenue-drop/245395"
+   ],
+   "headline": "MSM Malaysia returns to profit with US$11.9M quarterly earnings",
+   "published": "2026-11-30T09:52:00Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "MSM Malaysia Holdings Bhd",
+   "code": "5202",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.71,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "results turnaround to profit (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "MSM Malaysia returns to profit with US$11.9M quarterly earnings",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "bb10b0cb6c034634",
+   "first_seen_utc": "2026-11-29T19:10:44Z",
+   "last_seen_utc": "2026-11-29",
+   "source": "thesun",
+   "sources": [
+    "thesun"
+   ],
+   "url": "https://thesun.my/business/orkim-q3-net-profit-jumps-42-3-on-fleet-expansion/",
+   "urls": [
+    "https://thesun.my/business/orkim-q3-net-profit-jumps-42-3-on-fleet-expansion/"
+   ],
+   "headline": "Orkim Q3 net profit jumps 42.3% on fleet expansion",
+   "published": "2026-11-28T11:24:21Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Orkim Bhd",
+   "code": "5348",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.785,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "results jump, 42.3% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "Orkim strengthened its earnings visibility with a RM556 million contracted order book, long-term charter arrangements and an upgrade of its credit rating to AA by MARC Ratings.",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "43fca80bfb282e73",
+   "first_seen_utc": "2026-11-28T11:51:44Z",
+   "last_seen_utc": "2026-11-28",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/28/time-dotcom-9m-profit-rises-13-to-rm366-million-revenue-hits-rm1-4-billion/?utm_source=rss&utm_medium=rss&utm_campaign=time-dotcom-9m-profit-rises-13-to-rm366-million-revenue-hits-rm1-4-billion",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/28/time-dotcom-9m-profit-rises-13-to-rm366-million-revenue-hits-rm1-4-billion/?utm_source=rss&utm_medium=rss&utm_campaign=time-dotcom-9m-profit-rises-13-to-rm366-million-revenue-hits-rm1-4-billion"
+   ],
+   "headline": "TIME dotCom 9M Profit Rises 13% To RM366 Million, Revenue Hits RM1.4 Billion",
+   "published": "2026-11-28T08:13:00Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "TIME dotCom Bhd UUTILITTILITIESIES UTILITIUTILITI No. Stock ",
+   "code": "5031",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 5.54,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "results jump, 13% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "TIME dotCom Bhd recorded a 13.5% increase in net profit to RM366.2 million for the nine months ended September 30, 2026 (9MFY26), compared with RM322.6 million in the corresponding period last year, supported by stronger operating earnings and lower net foreign exchange losses. The telecommunication",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "2ec403ba58c95b85",
+   "first_seen_utc": "2026-11-28T11:51:44Z",
+   "last_seen_utc": "2026-11-28",
+   "source": "thesun",
+   "sources": [
+    "thesun"
+   ],
+   "url": "https://thesun.my/business/northeast-groups-fy26-net-profit-surges-88-7-to-rm38-8m/",
+   "urls": [
+    "https://thesun.my/business/northeast-groups-fy26-net-profit-surges-88-7-to-rm38-8m/"
+   ],
+   "headline": "Northeast Group’s FY26 net profit surges 88.7% to RM38.8m",
+   "published": "2026-11-28T09:05:01Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Northeast Group Bhd",
+   "code": "0325",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.835,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "results jump, 88.7% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "Stronger customer demand, higher delivery volumes and improved manufacturing efficiency lifted Northeast Group's FY2026 revenue by 41.5% to RM169.3 million.",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "225be6103950a9f2",
+   "first_seen_utc": "2026-11-28T11:51:44Z",
+   "last_seen_utc": "2026-11-28",
+   "source": "focusmalaysia",
+   "sources": [
+    "focusmalaysia"
+   ],
+   "url": "https://focusmalaysia.my/misc-yinson-privatisation-a-strategic-push-to-tap-global-growth-build-an-offshore-national-champ/",
+   "urls": [
+    "https://focusmalaysia.my/misc-yinson-privatisation-a-strategic-push-to-tap-global-growth-build-an-offshore-national-champ/"
+   ],
+   "headline": "MISC-Yinson privatisation: A strategic push to tap global growth, build an offshore national champ?",
+   "published": "2026-11-28T03:45:11Z",
+   "type": "other_value",
+   "tag": "privatisation",
+   "company_name": "MISC Bhd",
+   "code": "3816",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 8.1,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "other value-up: privatisation",
+   "status": "ongoing",
+   "raw_snippet": "Rystad Energy’s September analysis illustrates the potential. It estimates that a combination of both offshore businesses could make the combined entity the largest globally by fleet size, outpacing tier-1 contractors such as MODEC and SBM Offshore. The post MISC-Yinson privatisation: A strategic pu",
+   "rank_inputs": {
+    "type_weight": 1,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "799f61ec2294b5c6",
+   "first_seen_utc": "2026-11-27T11:59:19Z",
+   "last_seen_utc": "2026-11-27",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/27/ihh-revenue-hits-rm7-1-billion-profit-up-10-in-third-quarter/?utm_source=rss&utm_medium=rss&utm_campaign=ihh-revenue-hits-rm7-1-billion-profit-up-10-in-third-quarter",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/27/ihh-revenue-hits-rm7-1-billion-profit-up-10-in-third-quarter/?utm_source=rss&utm_medium=rss&utm_campaign=ihh-revenue-hits-rm7-1-billion-profit-up-10-in-third-quarter"
+   ],
+   "headline": "IHH Revenue Hits RM7.1 Billion, Profit Up 10% In Third Quarter",
+   "published": "2026-11-27T09:54:28Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "IHH Healthcare Bhd",
+   "code": "5225",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 7.9,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "results jump, 10% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "IHH Healthcare Bhd recorded a 10% year-on-year increase in net profit attributable to shareholders to RM679 million for the third quarter ended September 30, 2026 (3QFY2026), supported by higher patient volumes, more complex medical procedures and stronger contributions from its international health",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "4c1bce34c675469a",
+   "first_seen_utc": "2026-11-27T11:59:19Z",
+   "last_seen_utc": "2026-11-27",
+   "source": "google_news",
+   "sources": [
+    "google_news"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQTg1WHlNeHprLWZZYkNfWW5zVFlZbDA0b0ZiN0trdmZlbU16UlFGSUxzbW4wenZteTVGc3pyQjE3dlZjSERieXFmaFh0N2sxT3hKUUVGelNSMUNJX0xxdkpIUDFCQWFiLXU4T0tsZzNzWEJZdnlrb0hQN0dhU3dpVG81aWctTmwyRWV1MEc1clFMV2RkQWtfaE1qcE5NYV8ycVVOVExjT1REeFF2bC02T2d0VUQ5MWdyR1htS05qMA?oc=5",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMivwFBVV95cUxQQTg1WHlNeHprLWZZYkNfWW5zVFlZbDA0b0ZiN0trdmZlbU16UlFGSUxzbW4wenZteTVGc3pyQjE3dlZjSERieXFmaFh0N2sxT3hKUUVGelNSMUNJX0xxdkpIUDFCQWFiLXU4T0tsZzNzWEJZdnlrb0hQN0dhU3dpVG81aWctTmwyRWV1MEc1clFMV2RkQWtfaE1qcE5NYV8ycVVOVExjT1REeFF2bC02T2d0VUQ5MWdyR1htS05qMA?oc=5"
+   ],
+   "headline": "TMK extends earnings growth streak to six quarters, 3Q net profit jumps 58%",
+   "published": "2026-11-26T10:58:00Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "TMK Chemical Bhd",
+   "code": "5330",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 3.27,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "results jump, 58% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "TMK extends earnings growth streak to six quarters, 3Q net profit jumps 58%",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "149741ea320fdc1c",
+   "first_seen_utc": "2026-11-27T11:59:19Z",
+   "last_seen_utc": "2026-11-27",
+   "source": "thesun",
+   "sources": [
+    "thesun"
+   ],
+   "url": "https://thesun.my/business/chin-hin-propertys-q3-earnings-jump-106-on-stronger-development-contributions/",
+   "urls": [
+    "https://thesun.my/business/chin-hin-propertys-q3-earnings-jump-106-on-stronger-development-contributions/"
+   ],
+   "headline": "Chin Hin Property’s Q3 earnings jump 106% on stronger development contributions",
+   "published": "2026-11-27T09:03:15Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Chin Hin Group Bhd",
+   "code": "5273",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 2.07,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "results jump, 106% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "The property developer's unbilled sales grew to RM2.4 billion as at Sept 30, providing revenue visibility as construction progresses across its active developments.",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "030a50e762833a1c",
+   "first_seen_utc": "2026-11-27T11:59:19Z",
+   "last_seen_utc": "2026-11-27",
+   "source": "thesun",
+   "sources": [
+    "thesun"
+   ],
+   "url": "https://thesun.my/news/isf-groups-q3-net-profit-jumps-83-3-to-rm9-2m/",
+   "urls": [
+    "https://thesun.my/news/isf-groups-q3-net-profit-jumps-83-3-to-rm9-2m/"
+   ],
+   "headline": "ISF Group’s Q3 net profit jumps 83.3% to RM9.2m",
+   "published": "2026-11-27T10:35:36Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "ISF Group Bhd",
+   "code": "0390",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.66,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "results jump, 83.3% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "The group recorded a record-high quarterly net profit, with an unbilled order book of RM225.54mil providing earnings visibility until FY29.",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "cc533d47b3b74eca",
+   "first_seen_utc": "2026-11-26T12:04:09Z",
+   "last_seen_utc": "2026-11-26",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/26/mscs-9m26-net-profit-jumps-161-6-to-rm110-1-million-declares-5-sen-dividend/?utm_source=rss&utm_medium=rss&utm_campaign=mscs-9m26-net-profit-jumps-161-6-to-rm110-1-million-declares-5-sen-dividend",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/26/mscs-9m26-net-profit-jumps-161-6-to-rm110-1-million-declares-5-sen-dividend/?utm_source=rss&utm_medium=rss&utm_campaign=mscs-9m26-net-profit-jumps-161-6-to-rm110-1-million-declares-5-sen-dividend"
+   ],
+   "headline": "MSC’s 9M26 Net Profit Jumps 161.6% To RM110.1 Million, Declares 5 Sen Dividend",
+   "published": "2026-11-26T11:17:24Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Malaysia Smelting Corporation Bhd",
+   "code": "5916",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 1.37,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "results jump, 161.6% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "Malaysia Smelting Corporation Bhd’s (MSC) net profit surged 161.6% year-on-year (YoY) to RM110.1 million for the nine months ended Sept 30, 2026 (9M26), from RM42.1 million previously, driven by higher tin prices, stronger refined tin sales and a turnaround in its smelting business. Revenue jumped 4",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "exact"
+  },
+  {
+   "id": "97b56f28edef6ce2",
+   "first_seen_utc": "2026-11-26T12:04:09Z",
+   "last_seen_utc": "2026-11-26",
+   "source": "thesun",
+   "sources": [
+    "thesun"
+   ],
+   "url": "https://thesun.my/business/crest-builders-q3-net-profit-jumps-148-to-rm6-8m/",
+   "urls": [
+    "https://thesun.my/business/crest-builders-q3-net-profit-jumps-148-to-rm6-8m/"
+   ],
+   "headline": "Crest Builder’s Q3 net profit jumps 148% to RM6.8m",
+   "published": "2026-11-26T09:15:10Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Crest Builder Holdings Bhd",
+   "code": "8591",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.41,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "results jump, 148% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "Higher work progress across active construction sites lifted Crest Builder's third-quarter revenue by 43.9% to RM270.8 million, while profit before tax more than doubled to RM12.8 million.",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "912dc7e2a0192374",
+   "first_seen_utc": "2026-11-26T12:04:09Z",
+   "last_seen_utc": "2026-11-26",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/26/azam-jayas-3q26-net-profit-surges-118-to-rm9-1-million-but-9m26-earnings-slip-13-8-to-rm6-1-million/?utm_source=rss&utm_medium=rss&utm_campaign=azam-jayas-3q26-net-profit-surges-118-to-rm9-1-million-but-9m26-earnings-slip-13-8-to-rm6-1-million",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/26/azam-jayas-3q26-net-profit-surges-118-to-rm9-1-million-but-9m26-earnings-slip-13-8-to-rm6-1-million/?utm_source=rss&utm_medium=rss&utm_campaign=azam-jayas-3q26-net-profit-surges-118-to-rm9-1-million-but-9m26-earnings-slip-13-8-to-rm6-1-million"
+   ],
+   "headline": "Azam Jaya’s 3Q26 Net Profit Surges 118% To RM9.1 Million But 9M26 Earnings Slip 13.8% To RM6.1 Million",
+   "published": "2026-11-26T11:05:43Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Azam Jaya Bhd",
+   "code": "5329",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.93,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "results jump, 118% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "Azam Jaya Bhd staged a strong earnings recovery in the third quarter ended Sept 30, 2026 (3Q26), with net profit surging 118% year-on-year (YoY) to RM9.1 million, although its cumulative nine-month net profit declined 13.8% to RM6.1 million due to project margin adjustments made earlier in the year.",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "8284059b46b5e3aa",
+   "first_seen_utc": "2026-11-26T12:04:09Z",
+   "last_seen_utc": "2026-11-26",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/26/pekat-secures-additional-rm43-million-data-centre-contract-in-port-dickson/?utm_source=rss&utm_medium=rss&utm_campaign=pekat-secures-additional-rm43-million-data-centre-contract-in-port-dickson",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/26/pekat-secures-additional-rm43-million-data-centre-contract-in-port-dickson/?utm_source=rss&utm_medium=rss&utm_campaign=pekat-secures-additional-rm43-million-data-centre-contract-in-port-dickson"
+   ],
+   "headline": "Pekat Secures Additional RM43 Million Data Centre Contract In Port Dickson",
+   "published": "2026-11-26T08:43:31Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "Pekat Group Bhd",
+   "code": "0233",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 43.0,
+   "last_close_rm": 1.93,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM43m",
+   "status": "ongoing",
+   "raw_snippet": "Pekat Group Berhad announced that it had secured three additional subcontracts worth a combined RM43.18 million for the construction and installation of earthing and lightning protection systems at a hyperscale data centre project in Port Dickson, Negeri Sembilan. The three subcontracts, valued at R",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 43.0,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "5d45f6cdcf71eae7",
+   "first_seen_utc": "2026-11-26T12:04:09Z",
+   "last_seen_utc": "2026-11-26",
+   "source": "klse_screener",
+   "sources": [
+    "klse_screener"
+   ],
+   "url": "https://www.klsescreener.com/v2/announcements/view/11711855",
+   "urls": [
+    "https://www.klsescreener.com/v2/announcements/view/11711855"
+   ],
+   "headline": "Changes in Sub. S-hldr's Int (Section 138 of CA 2016) - EMPLOYEES PROVIDENT FUND BOARD",
+   "published": "2026-11-26T11:04:00Z",
+   "type": "fund_or_shariah",
+   "tag": "fund_buying",
+   "company_name": "Axiata Group Bhd",
+   "code": "6888",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 1.57,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "big fund ACQUIRED shares (KLSE s138 notice), holding after 0%",
+   "status": "ongoing",
+   "raw_snippet": "Changes in Sub. S-hldr's Int (Section 138 of CA 2016) AXIATA GROUP BERHAD Particulars of substantial Securities Holder Name EMPLOYEES PROVIDENT FUND BOARD Address 5th Floor, EPF Tower No. 1, Persiaran Kwasa Utama Shah Alam 40150 Selangor Malaysia. Company No. EPF ACT 1991 Nationality/Country of inco",
+   "rank_inputs": {
+    "type_weight": 1,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "5212f50295c43add",
+   "first_seen_utc": "2026-11-26T12:04:09Z",
+   "last_seen_utc": "2026-11-27",
+   "source": "google_news",
+   "sources": [
+    "google_news"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0JzTTBiR1docHFtby1CNUIzb21yZXlqSFF6U1N6Tk5PVGtnWkx0U2xYdlJ1V1FIa0RQd09JNGhPTGEyV0ZNLXFZcVdmMGwzOTJCTkVJemRWdzMxSXl2VnctN0Q1bWtQbS0tTDNxN2x0YkhoU3FLTnU3aUdaT3BNOVJMNHF3Z3BmaWJtOWU5Z1hsbU4zTkJ1NEw4QVhvaHJwcUhKTV9R?oc=5",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMipgFBVV95cUxPX0JzTTBiR1docHFtby1CNUIzb21yZXlqSFF6U1N6Tk5PVGtnWkx0U2xYdlJ1V1FIa0RQd09JNGhPTGEyV0ZNLXFZcVdmMGwzOTJCTkVJemRWdzMxSXl2VnctN0Q1bWtQbS0tTDNxN2x0YkhoU3FLTnU3aUdaT3BNOVJMNHF3Z3BmaWJtOWU5Z1hsbU4zTkJ1NEw4QVhvaHJwcUhKTV9R?oc=5"
+   ],
+   "headline": "InnoTek acquires 60% stake in Ablewin Technology Sdn Bhd for RM20.3 mil",
+   "published": "2026-11-25T13:31:22Z",
+   "type": "deal_premium",
+   "tag": null,
+   "company_name": "Ablewin Technology Sdn Bhd",
+   "code": null,
+   "on_shariah_list": null,
+   "deal_price_rm": null,
+   "stake_pct": 60.0,
+   "shares_m": null,
+   "deal_value_rm_m": 20.3,
+   "contract_value_rm_m": null,
+   "last_close_rm": null,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "stake deal but no price per share in the text",
+   "status": "ongoing",
+   "raw_snippet": "InnoTek acquires 60% stake in Ablewin Technology Sdn Bhd for RM20.3 mil",
+   "rank_inputs": {
+    "type_weight": 4,
+    "size_kind": "deal_value_rm_m",
+    "size_value": 20.3,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "unmatched: best 03024 0.77"
+  },
+  {
+   "id": "1504ee3cc5e14d99",
+   "first_seen_utc": "2026-11-26T12:04:09Z",
+   "last_seen_utc": "2026-11-26",
+   "source": "thesun",
+   "sources": [
+    "thesun"
+   ],
+   "url": "https://thesun.my/business/exsim-hospitality-secures-rm33-16m-advisory-deal-for-s-p-setias-kl-eco-city-tower/",
+   "urls": [
+    "https://thesun.my/business/exsim-hospitality-secures-rm33-16m-advisory-deal-for-s-p-setias-kl-eco-city-tower/"
+   ],
+   "headline": "EXSIM Hospitality secures RM33.16m advisory deal for SP Setia’s KL Eco City tower",
+   "published": "2026-11-26T10:35:36Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "Exsim Hospitality Bhd",
+   "code": "1287",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 33.16,
+   "last_close_rm": 0.47,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM33.16m",
+   "status": "ongoing",
+   "raw_snippet": "EXSIM Hospitality secures an estimated RM33.16 million project advisory fee for S P Setia's Residential Tower 3 development at KL Eco City, with an estimated construction cost of RM510.1 million.",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 33.16,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "782aa497ea368747",
+   "first_seen_utc": "2026-11-25T12:04:34Z",
+   "last_seen_utc": "2026-11-25",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/25/igbs-3q-profit-up-21-to-rm118-million-declares-7-5-sen-dividend/?utm_source=rss&utm_medium=rss&utm_campaign=igbs-3q-profit-up-21-to-rm118-million-declares-7-5-sen-dividend",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/25/igbs-3q-profit-up-21-to-rm118-million-declares-7-5-sen-dividend/?utm_source=rss&utm_medium=rss&utm_campaign=igbs-3q-profit-up-21-to-rm118-million-declares-7-5-sen-dividend"
+   ],
+   "headline": "IGB’s 3Q Profit Up 21% To RM118 Million, Declares 7.5 Sen Dividend",
+   "published": "2026-11-25T10:49:42Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "IGB Bhd",
+   "code": null,
+   "on_shariah_list": null,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": null,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "results jump, 21% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "IGB Bhd reported a 21% year-on-year increase in profit after tax to RM118 million for the third quarter ended September 30 2026 (3Q2026) compared to RM97 million, supported by stronger contributions from its retail, commercial property and property development businesses. The property group’s quarte",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "unmatched"
+  },
+  {
+   "id": "47eedf99bc5108e6",
+   "first_seen_utc": "2026-11-25T12:04:34Z",
+   "last_seen_utc": "2026-11-25",
+   "source": "google_news",
+   "sources": [
+    "google_news"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaW5STXBZdXVzeGJnMlBNazZaMDlzaXJfa0ZCZ0N5eWljZlZqNUQzaGl1akFuQVhJZ3F5Rk5pUkc0UU5odHNfWUxvREYzZ2RqaUtIV1NKemhBU3VBdWVnREtCbE5BRUtyZl9iTHAwX0pFZ1lZOHVvemZpWG1pVndxMHlya2JFX3NnS2tYZElIT05GR2ZfVjNJZ2c1Z25seVBXcGk1ZUczWWgwUEQ3Z2FHcEhuRmFYTlk3?oc=5",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaW5STXBZdXVzeGJnMlBNazZaMDlzaXJfa0ZCZ0N5eWljZlZqNUQzaGl1akFuQVhJZ3F5Rk5pUkc0UU5odHNfWUxvREYzZ2RqaUtIV1NKemhBU3VBdWVnREtCbE5BRUtyZl9iTHAwX0pFZ1lZOHVvemZpWG1pVndxMHlya2JFX3NnS2tYZElIT05GR2ZfVjNJZ2c1Z25seVBXcGk1ZUczWWgwUEQ3Z2FHcEhuRmFYTlk3?oc=5"
+   ],
+   "headline": "Notion VTec Swings to FY2026 Net Loss of RM10.2m Despite Q4 Return to Profit",
+   "published": "2026-11-24T13:51:00Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Notion VTec Bhd",
+   "code": "0083",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.54,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "results turnaround to profit (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "Notion VTec Swings to FY2026 Net Loss of RM10.2m Despite Q4 Return to Profit",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "3277fc4e5ff4b0b6",
+   "first_seen_utc": "2026-11-25T12:04:34Z",
+   "last_seen_utc": "2026-11-25",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/25/vantris-energy-secures-rm475-million-job-orders-from-petronas-carigali/?utm_source=rss&utm_medium=rss&utm_campaign=vantris-energy-secures-rm475-million-job-orders-from-petronas-carigali",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/25/vantris-energy-secures-rm475-million-job-orders-from-petronas-carigali/?utm_source=rss&utm_medium=rss&utm_campaign=vantris-energy-secures-rm475-million-job-orders-from-petronas-carigali"
+   ],
+   "headline": "Vantris Energy Secures RM475 Million Job Orders From Petronas Carigali",
+   "published": "2026-11-25T09:35:42Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "Vantris Energy Bhd",
+   "code": "5218",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 475.0,
+   "last_close_rm": 0.245,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM475m",
+   "status": "ongoing",
+   "raw_snippet": "Vantris Energy Bhd has secured work orders worth approximately RM475 million from PETRONAS Carigali Sdn Bhd for the transportation and installation (T&I) of offshore facilities, strengthening its order book and providing earnings visibility through the financial year ending January 2028. The company",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 475.0,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "2bd83d7afe173d2a",
+   "first_seen_utc": "2026-11-25T12:04:34Z",
+   "last_seen_utc": "2026-11-25",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/25/gfm-services-3q26-net-profit-surges-127-4-to-rm5-7-million/?utm_source=rss&utm_medium=rss&utm_campaign=gfm-services-3q26-net-profit-surges-127-4-to-rm5-7-million",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/25/gfm-services-3q26-net-profit-surges-127-4-to-rm5-7-million/?utm_source=rss&utm_medium=rss&utm_campaign=gfm-services-3q26-net-profit-surges-127-4-to-rm5-7-million"
+   ],
+   "headline": "GFM Services’ 3Q26 Net Profit Surges 127.4% To RM5.7 Million",
+   "published": "2026-11-25T11:00:51Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "GFM Services Bhd",
+   "code": "0039",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.16,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "results jump, 127.4% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "GFM Services Bhd’s net profit more than doubled, surging 127.4% year-on-year (YoY) to RM5.7 million for the third quarter ended Sept 30, 2026 (3Q26), from RM2.5 million previously, driven by stronger contributions from its expanded energy business and lower finance costs. Quarterly revenue climbed 4",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "13a68f6438c12bac",
+   "first_seen_utc": "2026-11-25T12:04:34Z",
+   "last_seen_utc": "2026-11-26",
+   "source": "google_news",
+   "sources": [
+    "google_news"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb1RycHRmT3hBM3RXZEx2XzQtVkR6bUFxZFhPcnRBSDZremVPZFdmZVN1Z3owY3BtRlM0VzFlNXZKLW1yUV9GWnVFTE5PLUxGSE5LT2txOEFkbTVzUllGdXlwZmh0ZzJqS1VORE5sLUUzN2hEa1BxNUxrdGV3aXRFakt5Rm1LVl9mR0VSeHQ2WjR5b1pqQ05TYlNnaS0yZjk5eS0zWEhRTVRLdmRIWEV3bA?oc=5",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb1RycHRmT3hBM3RXZEx2XzQtVkR6bUFxZFhPcnRBSDZremVPZFdmZVN1Z3owY3BtRlM0VzFlNXZKLW1yUV9GWnVFTE5PLUxGSE5LT2txOEFkbTVzUllGdXlwZmh0ZzJqS1VORE5sLUUzN2hEa1BxNUxrdGV3aXRFakt5Rm1LVl9mR0VSeHQ2WjR5b1pqQ05TYlNnaS0yZjk5eS0zWEhRTVRLdmRIWEV3bA?oc=5"
+   ],
+   "headline": "Stock Today: Petronas Chemicals Slips 0.79% Despite Return To Profit",
+   "published": "2026-11-25T04:00:40Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "PETRONAS Chemicals Group Bhd",
+   "code": "5183",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 3.79,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "results turnaround to profit, 79% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "Stock Today: Petronas Chemicals Slips 0.79% Despite Return To Profit",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "f4a15366b40078a9",
+   "first_seen_utc": "2026-11-24T12:00:07Z",
+   "last_seen_utc": "2026-11-24",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/24/petra-energy-returns-to-the-black-with-rm11-1-million-9m26-net-profit/?utm_source=rss&utm_medium=rss&utm_campaign=petra-energy-returns-to-the-black-with-rm11-1-million-9m26-net-profit",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/24/petra-energy-returns-to-the-black-with-rm11-1-million-9m26-net-profit/?utm_source=rss&utm_medium=rss&utm_campaign=petra-energy-returns-to-the-black-with-rm11-1-million-9m26-net-profit"
+   ],
+   "headline": "Petra Energy Returns To The Black With RM11.1 Million 9M26 Net Profit",
+   "published": "2026-11-24T10:27:49Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Petra Energy Bhd",
+   "code": "5133",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.615,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "results turnaround to profit, 48.5% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "Petra Energy Bhd returned to profitability with a profit after tax (PAT) of RM11.1 million for the nine months ended Sept 30, 2026 (9M26), reversing a loss of RM46.2 million a year earlier, driven by stronger services activities and the resumption of upstream operations. Revenue surged 48.5% year-on",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "exact"
+  },
+  {
+   "id": "c2d97a6d3d44d8bc",
+   "first_seen_utc": "2026-11-24T12:00:07Z",
+   "last_seen_utc": "2026-11-24",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/24/stronger-project-execution-lifts-kelingtons-9m26-net-profit-by-27-5-declares-4-sen-dividend/?utm_source=rss&utm_medium=rss&utm_campaign=stronger-project-execution-lifts-kelingtons-9m26-net-profit-by-27-5-declares-4-sen-dividend",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/24/stronger-project-execution-lifts-kelingtons-9m26-net-profit-by-27-5-declares-4-sen-dividend/?utm_source=rss&utm_medium=rss&utm_campaign=stronger-project-execution-lifts-kelingtons-9m26-net-profit-by-27-5-declares-4-sen-dividend"
+   ],
+   "headline": "Stronger Project Execution Lifts Kelington’s 9M26 Net Profit By 27.5%, Declares 4 Sen Dividend",
+   "published": "2026-11-24T11:13:20Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Kelington Group Bhd",
+   "code": "0151",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 7.07,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "results jump, 27.5% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "Kelington Group Bhd’s net profit surged 27.5% year-on-year (YoY) to RM128.3 million for the nine months ended Sept 30, 2026 (9M26), from RM100.7 million previously, driven by higher project activities and a more favourable project mix. Revenue climbed 21.9% YoY to RM1.06 billion from RM868.7 million",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "exact"
+  },
+  {
+   "id": "c1d331644685591e",
+   "first_seen_utc": "2026-11-24T12:00:07Z",
+   "last_seen_utc": "2026-11-24",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/24/southern-score-kicks-off-fy27-on-strong-footing-as-net-profit-surges-118-3-to-record-rm32-8-million/?utm_source=rss&utm_medium=rss&utm_campaign=southern-score-kicks-off-fy27-on-strong-footing-as-net-profit-surges-118-3-to-record-rm32-8-million",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/24/southern-score-kicks-off-fy27-on-strong-footing-as-net-profit-surges-118-3-to-record-rm32-8-million/?utm_source=rss&utm_medium=rss&utm_campaign=southern-score-kicks-off-fy27-on-strong-footing-as-net-profit-surges-118-3-to-record-rm32-8-million"
+   ],
+   "headline": "Southern Score Kicks Off FY27 On Strong Footing As Net Profit Surges 118.3% To Record RM32.8 Million",
+   "published": "2026-11-24T11:09:45Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Southern Score Builders Bhd",
+   "code": "0045",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.48,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "results jump, 118.3% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "Southern Score Builders Bhd (SSBB) kicked off FY27 on a strong footing, with net profit surging 118.3% year-on-year (YoY) to a record RM32.8 million for the first quarter ended Sept 30, 2026 (1Q27), driven by accelerated progress in data centre projects and sustained construction activities. Revenue",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "exact"
+  },
+  {
+   "id": "869a787cc401f9c3",
+   "first_seen_utc": "2026-11-24T12:00:07Z",
+   "last_seen_utc": "2026-11-24",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/24/kjts-secures-rm37-4-million-semiconductor-cleaning-services-contract/?utm_source=rss&utm_medium=rss&utm_campaign=kjts-secures-rm37-4-million-semiconductor-cleaning-services-contract",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/24/kjts-secures-rm37-4-million-semiconductor-cleaning-services-contract/?utm_source=rss&utm_medium=rss&utm_campaign=kjts-secures-rm37-4-million-semiconductor-cleaning-services-contract"
+   ],
+   "headline": "KJTS Secures RM37.4 Million Semiconductor Cleaning Services Contract",
+   "published": "2026-11-24T10:11:48Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "KJTS Group Bhd",
+   "code": "0293",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 37.4,
+   "last_close_rm": 0.945,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM37.4m",
+   "status": "ongoing",
+   "raw_snippet": "KJTS Group Bhd has secured a RM37.4 million cleaning services contract from a German-headquartered multinational semiconductor company for its manufacturing facility in Malaysia, strengthening the group’s presence in the semiconductor industry. The framework agreement, secured through its wholly own",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 37.4,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "c177b19f0f04b4a5",
+   "first_seen_utc": "2026-11-23T11:56:59Z",
+   "last_seen_utc": "2026-11-23",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/23/ock-to-acquire-80-stake-in-edotcos-cambodian-tower-business-for-us81-million/?utm_source=rss&utm_medium=rss&utm_campaign=ock-to-acquire-80-stake-in-edotcos-cambodian-tower-business-for-us81-million",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/23/ock-to-acquire-80-stake-in-edotcos-cambodian-tower-business-for-us81-million/?utm_source=rss&utm_medium=rss&utm_campaign=ock-to-acquire-80-stake-in-edotcos-cambodian-tower-business-for-us81-million"
+   ],
+   "headline": "OCK To Acquire 80% Stake In EDOTCO’s Cambodian Tower Business For US$81 Million",
+   "published": "2026-11-23T11:25:24Z",
+   "type": "deal_premium",
+   "tag": null,
+   "company_name": "OCK Group Bhd",
+   "code": "0172",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": 80.0,
+   "shares_m": null,
+   "deal_value_rm_m": 415.0,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.365,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "stake deal but no price per share in the text",
+   "status": "ongoing",
+   "raw_snippet": "OCK Group Bhd announced the proposed acquisition of an 80% equity stake in a Cambodian telecommunications tower business from Axiata Group Bhd’s subsidiary, EDOTCO Group Sdn Bhd, for US$81 million. The transaction values the Cambodian business at US$101.25 million (approximately RM415 million), with",
+   "rank_inputs": {
+    "type_weight": 4,
+    "size_kind": "deal_value_rm_m",
+    "size_value": 415.0,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "exact"
+  },
+  {
+   "id": "b6443e81d0467548",
+   "first_seen_utc": "2026-11-23T11:56:59Z",
+   "last_seen_utc": "2026-11-23",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/23/haily-group-bags-rm42-million-subcontract-for-semi-detached-shop-project-in-johor/?utm_source=rss&utm_medium=rss&utm_campaign=haily-group-bags-rm42-million-subcontract-for-semi-detached-shop-project-in-johor",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/23/haily-group-bags-rm42-million-subcontract-for-semi-detached-shop-project-in-johor/?utm_source=rss&utm_medium=rss&utm_campaign=haily-group-bags-rm42-million-subcontract-for-semi-detached-shop-project-in-johor"
+   ],
+   "headline": "Haily Group Bags RM42 Million Subcontract For Semi-Detached Shop Project In Johor",
+   "published": "2026-11-23T11:07:47Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "Haily Group Bhd",
+   "code": "0237",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 42.0,
+   "last_close_rm": 0.155,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM42m",
+   "status": "ongoing",
+   "raw_snippet": "Haily Group Berhad announced that it has secured a RM42.05 million subcontract through its wholly-owned subsidiary, from PGBG Construction Sdn. Bhd. a wholly-owned subsidiary of Main Market-listed Paragon Globe Berhad. The subcontract covers the construction and completion of 56 semi-detached shop o",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 42.0,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "exact"
+  },
+  {
+   "id": "7cdea0d9917caaa1",
+   "first_seen_utc": "2026-11-23T11:56:59Z",
+   "last_seen_utc": "2026-11-23",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/23/kjts-awarded-additional-rm68-million-subcontract-for-port-dickson-data-centre-project/?utm_source=rss&utm_medium=rss&utm_campaign=kjts-awarded-additional-rm68-million-subcontract-for-port-dickson-data-centre-project",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/23/kjts-awarded-additional-rm68-million-subcontract-for-port-dickson-data-centre-project/?utm_source=rss&utm_medium=rss&utm_campaign=kjts-awarded-additional-rm68-million-subcontract-for-port-dickson-data-centre-project"
+   ],
+   "headline": "KJTS Awarded Additional RM68 Million Subcontract For Port Dickson Data Centre Project",
+   "published": "2026-11-23T11:48:59Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "KJTS Group Bhd",
+   "code": "0293",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 68.0,
+   "last_close_rm": 0.95,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM68m",
+   "status": "ongoing",
+   "raw_snippet": "KJTS Group Bhd has secured an additional RM68 million subcontract from Gamuda Engineering Sdn Bhd (GESB) for mechanical engineering works at a hyperscale data centre in Port Dickson, Negeri Sembilan, bringing the total value of its recent data centre contract awards from Gamuda to RM116 million. The",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 68.0,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "exact"
+  },
+  {
+   "id": "7161675393e34c7d",
+   "first_seen_utc": "2026-11-23T11:56:59Z",
+   "last_seen_utc": "2026-11-23",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/23/khazanah-to-raise-edotco-stake-to-47-35-matching-axiata/?utm_source=rss&utm_medium=rss&utm_campaign=khazanah-to-raise-edotco-stake-to-47-35-matching-axiata",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/23/khazanah-to-raise-edotco-stake-to-47-35-matching-axiata/?utm_source=rss&utm_medium=rss&utm_campaign=khazanah-to-raise-edotco-stake-to-47-35-matching-axiata"
+   ],
+   "headline": "Khazanah To Raise EDOTCO Stake To 47.35%, Matching Axiata",
+   "published": "2026-11-23T11:45:55Z",
+   "type": "fund_or_shariah",
+   "tag": null,
+   "company_name": "Axiata Group Bhd",
+   "code": "6888",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 1.67,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "big fund buying/raising stake (headline)",
+   "status": "ongoing",
+   "raw_snippet": "Khazanah Nasional Bhd plans to increase its shareholding in EDOTCO Group from 31.71% to approximately 47.35%, forming an equal partnership with Axiata Group Bhd. The proposed investment follows Axiata’s announcement of plans to divest selected overseas EDOTCO businesses as part of a broader restruct",
+   "rank_inputs": {
+    "type_weight": 1,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "3ea3d8522bd3d841",
+   "first_seen_utc": "2026-11-23T11:56:59Z",
+   "last_seen_utc": "2026-11-23",
+   "source": "thesun",
+   "sources": [
+    "thesun"
+   ],
+   "url": "https://thesun.my/business/ajiya-returns-to-profitability-in-q3-fy26-despite-softer-revenue/",
+   "urls": [
+    "https://thesun.my/business/ajiya-returns-to-profitability-in-q3-fy26-despite-softer-revenue/"
+   ],
+   "headline": "Ajiya returns to profitability in Q3 FY26 despite softer revenue",
+   "published": "2026-11-23T09:59:41Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Ajiya Bhd",
+   "code": "7609",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.945,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "results turnaround to profit, 17.7% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "The group's operating profit rose 17.7% year-on-year to RM11.36 million, supported by lower operating expenses and contributions from other income.",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "2b743146819e4369",
+   "first_seen_utc": "2026-11-23T11:56:59Z",
+   "last_seen_utc": "2026-11-23",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/23/kitacon-secures-rm100-million-construction-contract-for-housing-project-in-negeri-sembilan/?utm_source=rss&utm_medium=rss&utm_campaign=kitacon-secures-rm100-million-construction-contract-for-housing-project-in-negeri-sembilan",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/23/kitacon-secures-rm100-million-construction-contract-for-housing-project-in-negeri-sembilan/?utm_source=rss&utm_medium=rss&utm_campaign=kitacon-secures-rm100-million-construction-contract-for-housing-project-in-negeri-sembilan"
+   ],
+   "headline": "Kitacon Secures RM100 Million Construction Contract For Housing Project In Negeri Sembilan",
+   "published": "2026-11-23T11:18:21Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "Kumpulan Kitacon Bhd",
+   "code": "5310",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 100.0,
+   "last_close_rm": 0.63,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM100m",
+   "status": "ongoing",
+   "raw_snippet": "Kumpulan Kitacon Bhd has secured a RM100.8 million construction contract from Saujana Prima Development Sdn Bhd to undertake the main building works for a residential development comprising 403 double-storey terrace houses in Bandar Tasik Senangin, Negeri Sembilan. The construction group said its wh",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 100.0,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "2881232aace6ce3c",
+   "first_seen_utc": "2026-11-23T11:56:59Z",
+   "last_seen_utc": "2026-11-23",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/23/public-bank-privatisation-of-public-financial-holdings-wins-shareholder-approval-delisting-expected-9-dec/?utm_source=rss&utm_medium=rss&utm_campaign=public-bank-privatisation-of-public-financial-holdings-wins-shareholder-approval-delisting-expected-9-dec",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/23/public-bank-privatisation-of-public-financial-holdings-wins-shareholder-approval-delisting-expected-9-dec/?utm_source=rss&utm_medium=rss&utm_campaign=public-bank-privatisation-of-public-financial-holdings-wins-shareholder-approval-delisting-expected-9-dec"
+   ],
+   "headline": "Public Bank Privatisation Of Public Financial Holdings Wins Shareholder Approval, Delisting Expected 9 Dec",
+   "published": "2026-11-23T11:02:22Z",
+   "type": "other_value",
+   "tag": "privatisation",
+   "company_name": "Public Bank Bhd",
+   "code": null,
+   "on_shariah_list": null,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": null,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "other value-up: privatisation",
+   "status": "ongoing",
+   "raw_snippet": "Public Bank Bhd has secured shareholder approval for its proposed privatisation of Hong Kong-listed Public Financial Holdings Ltd (PFHL), clearing a major hurdle towards taking the company private and withdrawing its listing from the Hong Kong Stock Exchange. In a joint announcement today, Public Ba",
+   "rank_inputs": {
+    "type_weight": 1,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "unmatched: best 7013 0.56"
+  },
+  {
+   "id": "12be26196a5c808b",
+   "first_seen_utc": "2026-11-23T11:56:59Z",
+   "last_seen_utc": "2026-11-23",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/23/elsa-swings-back-to-profit-with-rm3-6-million-3q26-pat-on-stronger-robotics-digital-solutions/?utm_source=rss&utm_medium=rss&utm_campaign=elsa-swings-back-to-profit-with-rm3-6-million-3q26-pat-on-stronger-robotics-digital-solutions",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/23/elsa-swings-back-to-profit-with-rm3-6-million-3q26-pat-on-stronger-robotics-digital-solutions/?utm_source=rss&utm_medium=rss&utm_campaign=elsa-swings-back-to-profit-with-rm3-6-million-3q26-pat-on-stronger-robotics-digital-solutions"
+   ],
+   "headline": "Elsa Swings Back To Profit With RM3.6 Million 3Q26 PAT On Stronger Robotics, Digital Solutions",
+   "published": "2026-11-23T11:21:07Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Revenue Group Bhd",
+   "code": "0200",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.075,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "results turnaround to profit, 35.2% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "Elsa Bhd returned to profitability in the third quarter ended Sept 30, 2026 (3Q26), posting a profit after tax (PAT) of RM3.6 million against a net loss of RM1.9 million in the preceding quarter, driven by stronger contributions from robotics and digital solutions alongside improved gross margins. R",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "03fc9bb21ae1d652",
+   "first_seen_utc": "2026-11-23T11:56:59Z",
+   "last_seen_utc": "2026-11-23",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/23/ramssol-to-acquire-additional-49-stake-in-thai-based-geekstart-for-rm35-million/?utm_source=rss&utm_medium=rss&utm_campaign=ramssol-to-acquire-additional-49-stake-in-thai-based-geekstart-for-rm35-million",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/23/ramssol-to-acquire-additional-49-stake-in-thai-based-geekstart-for-rm35-million/?utm_source=rss&utm_medium=rss&utm_campaign=ramssol-to-acquire-additional-49-stake-in-thai-based-geekstart-for-rm35-million"
+   ],
+   "headline": "Ramssol To Acquire Additional 49% Stake In Thai Based GeekStart For RM35 Million",
+   "published": "2026-11-23T11:41:31Z",
+   "type": "deal_premium",
+   "tag": null,
+   "company_name": "Ramssol Group Bhd",
+   "code": "0236",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": 49.0,
+   "shares_m": null,
+   "deal_value_rm_m": 35.0,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.78,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "stake deal but no price per share in the text",
+   "status": "ongoing",
+   "raw_snippet": "Ramssol Group Bhd is seeking to strengthen its presence in Thailand’s technology sector through the proposed acquisition of an additional 48.997% equity interest in GeekStart Company Limited for RM35 million, raising its ownership in the software development company to nearly 100%. In a statement, t",
+   "rank_inputs": {
+    "type_weight": 4,
+    "size_kind": "deal_value_rm_m",
+    "size_value": 35.0,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "b5f15c3a01c389db",
+   "first_seen_utc": "2026-11-22T11:45:23Z",
+   "last_seen_utc": "2026-11-22",
+   "source": "thesun",
+   "sources": [
+    "thesun"
+   ],
+   "url": "https://thesun.my/business/geohan-secures-new-contracts-worth-rm119-9-million-in-total/",
+   "urls": [
+    "https://thesun.my/business/geohan-secures-new-contracts-worth-rm119-9-million-in-total/"
+   ],
+   "headline": "Geohan secures new contracts worth RM119.9 million in total",
+   "published": "2026-11-22T09:55:00Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "Geohan Corporation Bhd",
+   "code": "5345",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 119.9,
+   "last_close_rm": 0.3,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM119.9m",
+   "status": "ongoing",
+   "raw_snippet": "Latest awards lifted group’s year-to-date contract wins to RM399 million",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 119.9,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "e61b4b31fd3412bd",
+   "first_seen_utc": "2026-11-20T11:59:09Z",
+   "last_seen_utc": "2026-11-20",
+   "source": "thesun",
+   "sources": [
+    "thesun"
+   ],
+   "url": "https://thesun.my/business/ei-power-q3-net-profit-jumps-261-8-to-rm11-5m/",
+   "urls": [
+    "https://thesun.my/business/ei-power-q3-net-profit-jumps-261-8-to-rm11-5m/"
+   ],
+   "headline": "EI Power Q3 net profit jumps 261.8% to RM11.5m",
+   "published": "2026-11-20T07:26:42Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "EI Power Bhd",
+   "code": "0453",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 11.5,
+   "last_close_rm": 0.625,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM11.5m",
+   "status": "ongoing",
+   "raw_snippet": "Backed by a RM194.9 million unbilled order book, the group is looking to secure larger mission-critical power projects in Malaysia, pursue tenders in Thailand and tap opportunities in the renewable energy sector.",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 11.5,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "8742309be8a6b62a",
+   "first_seen_utc": "2026-11-20T11:59:09Z",
+   "last_seen_utc": "2026-11-20",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/20/mn-holdings-secures-record-rm1-2-billion-solar-epcc-contract-in-terengganu/?utm_source=rss&utm_medium=rss&utm_campaign=mn-holdings-secures-record-rm1-2-billion-solar-epcc-contract-in-terengganu",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/20/mn-holdings-secures-record-rm1-2-billion-solar-epcc-contract-in-terengganu/?utm_source=rss&utm_medium=rss&utm_campaign=mn-holdings-secures-record-rm1-2-billion-solar-epcc-contract-in-terengganu"
+   ],
+   "headline": "MN Holdings Secures Record RM1.2 Billion Solar EPCC Contract In Terengganu",
+   "published": "2026-11-20T10:21:17Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "MN Holdings Bhd",
+   "code": "0245",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 1200.0,
+   "last_close_rm": 2.91,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM1200m",
+   "status": "ongoing",
+   "raw_snippet": "MN Holdings Bhd has secured its largest contract to date, valued at RM1.12 billion, for the development of two large-scale solar photovoltaic facilities in Kemaman, Terengganu. In a statement today, the infrastructure utilities construction and engineering specialist said its wholly-owned subsidiary",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 1200.0,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "2cd9e1d83caaf88d",
+   "first_seen_utc": "2026-11-20T11:59:09Z",
+   "last_seen_utc": "2026-11-20",
+   "source": "thesun",
+   "sources": [
+    "thesun"
+   ],
+   "url": "https://thesun.my/business/oxford-innotech-q3-net-profit-jumps-374-on-stronger-semiconductor-data-centre-orders/",
+   "urls": [
+    "https://thesun.my/business/oxford-innotech-q3-net-profit-jumps-374-on-stronger-semiconductor-data-centre-orders/"
+   ],
+   "headline": "Oxford Innotech Q3 net profit jumps 374% on stronger semiconductor, data centre orders",
+   "published": "2026-11-20T10:13:07Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Oxford Innotech Bhd",
+   "code": "0368",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.47,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "results jump, 374% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "Higher mass production orders from semiconductor customers and steady data centre project deliveries lifted Oxford Innotech's Q3 FY26 revenue by 121.4% year-on-year to RM30.8 million.",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "261692f8472607f3",
+   "first_seen_utc": "2026-11-20T11:59:09Z",
+   "last_seen_utc": "2026-11-20",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/20/p-i-e-industrial-bags-us99-82-million-ai-server-order-but-sees-minimal-earnings-contribution/?utm_source=rss&utm_medium=rss&utm_campaign=p-i-e-industrial-bags-us99-82-million-ai-server-order-but-sees-minimal-earnings-contribution",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/20/p-i-e-industrial-bags-us99-82-million-ai-server-order-but-sees-minimal-earnings-contribution/?utm_source=rss&utm_medium=rss&utm_campaign=p-i-e-industrial-bags-us99-82-million-ai-server-order-but-sees-minimal-earnings-contribution"
+   ],
+   "headline": "P.I.E Industrial Bags US$99.82 Million AI Server Order But Sees Minimal Earnings Contribution",
+   "published": "2026-11-20T09:43:34Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "P .I.E. Industrial Bhd",
+   "code": "7095",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 1.5,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "contract/order win, no amount",
+   "status": "ongoing",
+   "raw_snippet": "P.I.E. Industrial Bhd has secured a purchase order worth US$99.82 million from a new overseas multinational customer for the assembly of artificial intelligence (AI) server-related products used in data centres. However, the electronics manufacturing services provider cautioned that the order would ",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "e6874b2f636a6762",
+   "first_seen_utc": "2026-11-19T12:00:01Z",
+   "last_seen_utc": "2026-11-19",
+   "source": "thesun",
+   "sources": [
+    "thesun"
+   ],
+   "url": "https://thesun.my/business/mgb-net-profit-up-10-y-o-y-to-rm39-9m/",
+   "urls": [
+    "https://thesun.my/business/mgb-net-profit-up-10-y-o-y-to-rm39-9m/"
+   ],
+   "headline": "MGB net profit up 10% y-o-y to RM39.9m",
+   "published": "2026-11-19T08:55:23Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "MGB Bhd",
+   "code": "7595",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.38,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "results jump, 10% (headline only, numbers not checked); code 7595 by exact",
+   "status": "ongoing",
+   "raw_snippet": "PETALING JAYA: MGB Bhd, a construction, property development and Industrialised Building System (IBS) precast concrete manufacturer and subsidiary of LBS Bina Group Bhd, recorded revenue of RM157.7 million for the unaudited third quarter financial results ended Sept 30, 2026 (Q3’26), compared to RM2",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "exact"
+  },
+  {
+   "id": "c9e654020c914447",
+   "first_seen_utc": "2026-11-19T12:00:01Z",
+   "last_seen_utc": "2026-11-19",
+   "source": "focusmalaysia",
+   "sources": [
+    "focusmalaysia"
+   ],
+   "url": "https://focusmalaysia.my/avangaads-9m-net-earnings-jumps-43-to-rm24m-3q-margin-hits-year-high-40-5/",
+   "urls": [
+    "https://focusmalaysia.my/avangaads-9m-net-earnings-jumps-43-to-rm24m-3q-margin-hits-year-high-40-5/"
+   ],
+   "headline": "Avangaad’s 9M net earnings jumps 43% to RM24m; 3Q margin hits year-high 40.5%",
+   "published": "2026-11-19T03:08:28Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Avangaad Bhd",
+   "code": "5259",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.295,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "results jump, 43% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "The operating backdrop remained supportive of offshore activity. PETRONAS’s upstream capital spending rose 19% yoy to RM8.7 bil in 1H FY2026, according to RHB Research while oil prices stayed elevated amid supply disruption in West Asia. The post Avangaad’s 9M net earnings jumps 43% to RM24m; 3Q mar",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "b3dc34ae3c04b1d4",
+   "first_seen_utc": "2026-11-19T12:00:01Z",
+   "last_seen_utc": "2026-11-19",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/19/signature-alliance-secures-rm60-38-million-iskl-campus-upgrading-contract/?utm_source=rss&utm_medium=rss&utm_campaign=signature-alliance-secures-rm60-38-million-iskl-campus-upgrading-contract",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/19/signature-alliance-secures-rm60-38-million-iskl-campus-upgrading-contract/?utm_source=rss&utm_medium=rss&utm_campaign=signature-alliance-secures-rm60-38-million-iskl-campus-upgrading-contract"
+   ],
+   "headline": "Signature Alliance Secures RM60.38 Million ISKL Campus Upgrading Contract",
+   "published": "2026-11-19T10:36:48Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "Signature Alliance Group Bhd",
+   "code": "0360",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 60.38,
+   "last_close_rm": 0.625,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM60.38m",
+   "status": "ongoing",
+   "raw_snippet": "Signature Alliance Group Bhd (SAG) has secured an RM60.38 million contract from The International School of Kuala Lumpur (ISKL) to undertake building upgrading and extension works at its Ampang Hilir campus in Kuala Lumpur. The Letter of Award was accepted on Nov 19, 2026, by SAG’s wholly-owned subs",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 60.38,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "94065fea0b3a8e9d",
+   "first_seen_utc": "2026-11-19T12:00:01Z",
+   "last_seen_utc": "2026-11-19",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/19/dnex-returns-to-black-with-rm103-5-million-pat-in-9m26-on-semiconductor-recovery/?utm_source=rss&utm_medium=rss&utm_campaign=dnex-returns-to-black-with-rm103-5-million-pat-in-9m26-on-semiconductor-recovery",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/19/dnex-returns-to-black-with-rm103-5-million-pat-in-9m26-on-semiconductor-recovery/?utm_source=rss&utm_medium=rss&utm_campaign=dnex-returns-to-black-with-rm103-5-million-pat-in-9m26-on-semiconductor-recovery"
+   ],
+   "headline": "DNeX Returns To Black With RM103.5 Million PAT In 9M26 On Semiconductor Recovery",
+   "published": "2026-11-19T10:30:54Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Dagang Nexchange Bhd",
+   "code": "4456",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.39,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "results turnaround to profit (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "Dagang NeXchange Bhd (DNeX) returned to profitability with a profit after tax (PAT) of RM103.5 million for the nine months ended Sept 30, 2026 (9M26), reversing a loss after tax of RM71.6 million a year earlier, driven by a turnaround in its semiconductor business and positive contributions from its",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "830613bfa0cae810",
+   "first_seen_utc": "2026-11-19T12:00:01Z",
+   "last_seen_utc": "2026-11-19",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/19/shin-yang-awarded-rm316-million-contract-to-complete-two-patrol-vessels-for-maritime-agency/?utm_source=rss&utm_medium=rss&utm_campaign=shin-yang-awarded-rm316-million-contract-to-complete-two-patrol-vessels-for-maritime-agency",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/19/shin-yang-awarded-rm316-million-contract-to-complete-two-patrol-vessels-for-maritime-agency/?utm_source=rss&utm_medium=rss&utm_campaign=shin-yang-awarded-rm316-million-contract-to-complete-two-patrol-vessels-for-maritime-agency"
+   ],
+   "headline": "Shin Yang Awarded RM316 Million Contract To Complete Two Patrol Vessels For Maritime Agency",
+   "published": "2026-11-19T09:47:17Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "Shin Yang Group Bhd",
+   "code": "5173",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 316.0,
+   "last_close_rm": 0.71,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM316m",
+   "status": "ongoing",
+   "raw_snippet": "Shin Yang Group Bhd has secured a RM316 million contract from the Ministry of Home Affairs to complete the remaining construction works on two offshore patrol vessels (OPVs) for the Malaysian Maritime Enforcement Agency (MMEA). The group said its wholly-owned subsidiary, Shin Yang Shipyard Sdn Bhd, ",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 316.0,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "821792e217677df5",
+   "first_seen_utc": "2026-11-19T12:00:01Z",
+   "last_seen_utc": "2026-11-19",
+   "source": "klse_screener",
+   "sources": [
+    "klse_screener"
+   ],
+   "url": "https://www.klsescreener.com/v2/announcements/view/11705871",
+   "urls": [
+    "https://www.klsescreener.com/v2/announcements/view/11705871"
+   ],
+   "headline": "Changes in Sub. S-hldr's Int (Section 138 of CA 2016) - EMPLOYEES PROVIDENT FUND BOARD",
+   "published": "2026-11-19T11:01:00Z",
+   "type": "fund_or_shariah",
+   "tag": "fund_buying",
+   "company_name": "Axiata Group Bhd",
+   "code": "6888",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 1.67,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "big fund ACQUIRED shares (KLSE s138 notice), holding after 0%",
+   "status": "ongoing",
+   "raw_snippet": "Changes in Sub. S-hldr's Int (Section 138 of CA 2016) AXIATA GROUP BERHAD Particulars of substantial Securities Holder Name EMPLOYEES PROVIDENT FUND BOARD Address 5th Floor, EPF Tower No. 1, Persiaran Kwasa Utama Shah Alam 40150 Selangor Malaysia. Company No. EPF ACT 1991 Nationality/Country of inco",
+   "rank_inputs": {
+    "type_weight": 1,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "109b38b4db92c58b",
+   "first_seen_utc": "2026-11-19T12:00:01Z",
+   "last_seen_utc": "2026-11-19",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/19/sum-technology-wins-rm7-64-million-mepf-contract-for-johor-chemical-manufacturing-plant/?utm_source=rss&utm_medium=rss&utm_campaign=sum-technology-wins-rm7-64-million-mepf-contract-for-johor-chemical-manufacturing-plant",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/19/sum-technology-wins-rm7-64-million-mepf-contract-for-johor-chemical-manufacturing-plant/?utm_source=rss&utm_medium=rss&utm_campaign=sum-technology-wins-rm7-64-million-mepf-contract-for-johor-chemical-manufacturing-plant"
+   ],
+   "headline": "Sum Technology Wins RM7.64 Million MEPF Contract For Johor Chemical Manufacturing Plant",
+   "published": "2026-11-19T10:39:24Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "Manufacturing Plant. Sum Technology Bhd",
+   "code": null,
+   "on_shariah_list": null,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 7.64,
+   "last_close_rm": null,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "contract/order win, RM7.64m, code unmatched",
+   "status": "ongoing",
+   "raw_snippet": "Sum Technology Bhd has bagged an RM7.64 million contract for mechanical, electrical, process utilities and fire fighting (MEPF) works at a proposed chemical manufacturing plant in Pasir Gudang, Johor, further expanding its footprint in the industrial manufacturing sector. The contract, secured throu",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 7.64,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "unmatched: best 0070 0.89"
+  },
+  {
+   "id": "eab85469c2db096d",
+   "first_seen_utc": "2026-11-18T12:01:49Z",
+   "last_seen_utc": "2026-11-22",
+   "source": "klse_screener",
+   "sources": [
+    "klse_screener",
+    "google_news"
+   ],
+   "url": "https://www.klsescreener.com/v2/announcements/view/11704879",
+   "urls": [
+    "https://www.klsescreener.com/v2/announcements/view/11704879",
+    "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcmtCakRLNW5PLUZON0pCcnUxN0NGOGk2NEVocjVNUU94dWF6NmQ4RnNmVU91YnZfTlNPV0F2NDNCS1BwV0dqdWlMd3dILWl4NDc1N04xZzFJdjdEMWFtWHpHVUxQeWZLQUoyTkRRYlE3dlpKN1JHcFVCbUxTOVhfYk9kQ2JsRlNHWTI0SmE5aUpnc0JvMTFLdnRndmR5Tm9vR0xBTTRTZHNBd1ZPRG4tSHFYblNTeTJKdklxclBuLXpIckJkWjJWY3NWeWhiLTF5bXotNzhaSVBBUld4dS1fa1hHU1M?oc=5",
+    "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUUVKdWE5czdaSHg4YTlLM3haMTNSMmFfeHNZcTQwMzhrVHQ4YmdSQjNzdFBXZkVLRTdidXgzVmxHUmNFNklxWV8tU0x4VmdXcEFMNk15NFRNQzMtTUpGRkRZTUhMbFprbGxsYWNpajZJd2VRVXdpREtxeDdVV2FzRzgyWXhPUUt0MDhpNWk3MzBFYzMyQWdkcFYwaw?oc=5",
+    "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xMVNLWkczY1h1OUtQRWRfaXZVbVF1VVViMFprYXhRaEJIcm0waHlhdVlqQmJzd0thQVZ4VWFJY1pPcWJKQ19raEk0MTdpTnhu?oc=5",
+    "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWmJPRzZmSG8ycm9ZTW51aUxXaHo0RFZ5M1p6ZXZaYi0yMFZjWUk2bTh2NnU3Sk1IN3lHN19pV1pZZmRRbzEzcmpuR0NqSDBQeUs1cUx1WGg3YTdxdmk4UnA2UHJWS1lOMUkxS3RQZnZKbGJhSUR6cGxDRi11SERjN2JwNjVWRnhYa3VsdlVCbmpIRHFtS0p3TkZieTByTjVrd1RaX04xT3owN2JGTUE?oc=5"
+   ],
+   "headline": "TAKE-OVERS & MERGERS (PARAGRAPH/RULE 9.19 (47A))",
+   "published": "2026-11-18T11:14:00Z",
+   "type": "offer",
+   "tag": null,
+   "company_name": "United Malacca Bhd",
+   "code": "2593",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 6.1,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "offer language",
+   "status": "ongoing",
+   "raw_snippet": "TAKE-OVERS & MERGERS (PARAGRAPH/RULE 9.19 (47A)) Description UNITED MALACCA BERHAD (\"UMB\") UNCONDITIONAL MANDATORY TAKE-OVER OFFER BY PROSPER TRADING SDN BHD (\"OFFEROR\"), TEE KIM TEE @ TEE CHING TEE AND TEE CHENG HUA (COLLECTIVELY REFERRED TO AS THE \"JOINT ULTIMATE OFFERORS\") THROUGH UOB KAY HIAN (M",
+   "rank_inputs": {
+    "type_weight": 5,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "de543811e2eb3852",
+   "first_seen_utc": "2026-11-18T12:01:49Z",
+   "last_seen_utc": "2026-11-18",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/18/guan-chong-9m26-net-profit-soars-255-5-to-rm654-2-million-declares-2-sen-dividend/?utm_source=rss&utm_medium=rss&utm_campaign=guan-chong-9m26-net-profit-soars-255-5-to-rm654-2-million-declares-2-sen-dividend",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/18/guan-chong-9m26-net-profit-soars-255-5-to-rm654-2-million-declares-2-sen-dividend/?utm_source=rss&utm_medium=rss&utm_campaign=guan-chong-9m26-net-profit-soars-255-5-to-rm654-2-million-declares-2-sen-dividend"
+   ],
+   "headline": "Guan Chong 9M26 Net Profit Soars 255.5% To RM654.2 Million, Declares 2 Sen Dividend",
+   "published": "2026-11-18T11:01:32Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Guan Chong Bhd",
+   "code": "5102",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 1.35,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "results jump, 255.5% (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "Guan Chong Bhd recorded a 255.5% surge in net profit to RM654.2 million for the nine months ended Sept 30, 2026 (9M26), from RM184 million a year earlier, driven by effective management of cocoa purchase and sales positions, while declaring a fourth interim dividend of two sen per share. Despite the",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "d3fb83c79491c52f",
+   "first_seen_utc": "2026-11-18T12:01:49Z",
+   "last_seen_utc": "2026-11-18",
+   "source": "klse_screener",
+   "sources": [
+    "klse_screener"
+   ],
+   "url": "https://www.klsescreener.com/v2/announcements/view/11704851",
+   "urls": [
+    "https://www.klsescreener.com/v2/announcements/view/11704851"
+   ],
+   "headline": "TAKE-OVERS & MERGERS (PARAGRAPH/RULE 9.19 (47A))",
+   "published": "2026-11-18T10:53:00Z",
+   "type": "offer",
+   "tag": null,
+   "company_name": "Yinson Holdings Berhad",
+   "code": null,
+   "on_shariah_list": false,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": null,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "offer language",
+   "status": "ongoing",
+   "raw_snippet": "TAKE-OVERS & MERGERS (PARAGRAPH/RULE 9.19 (47A)) Description PROPOSED ACQUISITION BY MY OFFSHORE HOLDINGS SDN BHD, MISC OBU HOLDINGS (L) PTE LTD, YINSON LEGACY SDN BHD AND KWASA LAYAR SDN BHD (COLLECTIVELY, THE \"JOINT OFFERORS\") OF THE REMAINING ORDINARY SHARES IN THE COMPANY NOT ALREADY OWNED BY TH",
+   "rank_inputs": {
+    "type_weight": 5,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "unmatched: best 9997 0.81"
+  },
+  {
+   "id": "c18b447d70e5fb6a",
+   "first_seen_utc": "2026-11-18T12:01:49Z",
+   "last_seen_utc": "2026-11-18",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/18/manforce-secures-rm9-4-million-foreign-worker-management-contract/?utm_source=rss&utm_medium=rss&utm_campaign=manforce-secures-rm9-4-million-foreign-worker-management-contract",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/18/manforce-secures-rm9-4-million-foreign-worker-management-contract/?utm_source=rss&utm_medium=rss&utm_campaign=manforce-secures-rm9-4-million-foreign-worker-management-contract"
+   ],
+   "headline": "Manforce Secures RM9.4 Million Foreign Worker Management Contract",
+   "published": "2026-11-18T10:25:39Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "Manforce Group Bhd",
+   "code": "0450",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 9.4,
+   "last_close_rm": 0.3,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM9.4m",
+   "status": "ongoing",
+   "raw_snippet": "Manforce Group Bhd has secured a RM9.4 million contract from Good Taste Oriental (Jade Square) Sdn Bhd to provide foreign worker management services over three years, strengthening its presence in Malaysia’s food and beverage sector. The contract, awarded to its wholly owned subsidiary Manforce Reso",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 9.4,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "8a7928f988c92200",
+   "first_seen_utc": "2026-11-18T12:01:49Z",
+   "last_seen_utc": "2026-11-18",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/18/avangaad-9m26-net-profit-surges-43-1-to-rm24-million-on-improved-earnings/?utm_source=rss&utm_medium=rss&utm_campaign=avangaad-9m26-net-profit-surges-43-1-to-rm24-million-on-improved-earnings",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/18/avangaad-9m26-net-profit-surges-43-1-to-rm24-million-on-improved-earnings/?utm_source=rss&utm_medium=rss&utm_campaign=avangaad-9m26-net-profit-surges-43-1-to-rm24-million-on-improved-earnings"
+   ],
+   "headline": "Avangaad 9M26 Net Profit Surges 43.1% To RM24 Million On Improved Earnings",
+   "published": "2026-11-18T10:15:01Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Avangaad Bhd",
+   "code": "5259",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 0.295,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "results jump, 43.1% (headline only, numbers not checked); code 5259 by exact",
+   "status": "ongoing",
+   "raw_snippet": "Avangaad Bhd recorded a 43.1% surge in net profit attributable to shareholders to RM24 million for the nine months ended Sept 30, 2026 (9M26), supported by a gain from vessel disposal and improved operational performance. Revenue rose 1.7% to RM97.3 million from RM95.7 million a year earlier, primar",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "exact"
+  },
+  {
+   "id": "7ec741486afb1557",
+   "first_seen_utc": "2026-11-18T12:01:49Z",
+   "last_seen_utc": "2026-11-18",
+   "source": "thesun",
+   "sources": [
+    "thesun"
+   ],
+   "url": "https://thesun.my/business/solarvest-upgraded-to-buy-on-growth-prospects-berjaya-research/",
+   "urls": [
+    "https://thesun.my/business/solarvest-upgraded-to-buy-on-growth-prospects-berjaya-research/"
+   ],
+   "headline": "Solarvest upgraded to buy on growth prospects – Berjaya Research",
+   "published": "2026-11-18T07:37:55Z",
+   "type": "other_value",
+   "tag": "analyst",
+   "company_name": "Solarvest Holdings Bhd",
+   "code": "0215",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 3.69,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "other value-up: analyst",
+   "status": "ongoing",
+   "raw_snippet": "Berjaya Research has upgraded its recommendation on Solarvest Holdings Bhd to “buy”, citing its RM2.2 billion orderbook and growth opportunities from upcoming LSS6 and CRESS projects. The research house maintained its target price of RM4.62, implying a potential upside of 31.6%.",
+   "rank_inputs": {
+    "type_weight": 1,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "095c5ee3552bfaed",
+   "first_seen_utc": "2026-11-18T12:01:49Z",
+   "last_seen_utc": "2026-11-18",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/18/sports-toto-1q27-profit-rises-3-as-hr-owen-narrows-losses-declares-2-sen-dividend/?utm_source=rss&utm_medium=rss&utm_campaign=sports-toto-1q27-profit-rises-3-as-hr-owen-narrows-losses-declares-2-sen-dividend",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/18/sports-toto-1q27-profit-rises-3-as-hr-owen-narrows-losses-declares-2-sen-dividend/?utm_source=rss&utm_medium=rss&utm_campaign=sports-toto-1q27-profit-rises-3-as-hr-owen-narrows-losses-declares-2-sen-dividend"
+   ],
+   "headline": "Sports Toto 1Q27 Profit Rises 3% As HR Owen Narrows Losses, Declares 2 Sen Dividend",
+   "published": "2026-11-18T10:57:31Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Sen Dividend. Sports Toto Bhd",
+   "code": null,
+   "on_shariah_list": null,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": null,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "results jump (headline only, numbers not checked)",
+   "status": "ongoing",
+   "raw_snippet": "Sports Toto Bhd recorded a 3% increase in pre-tax profit for the first quarter ended Sept 30, 2026 (1Q27), supported by reduced losses at its British luxury car dealership HR Owen, despite weaker group revenue and lottery sales. HR Owen narrowed its quarterly pre-tax loss to RM5.5 million from RM9.4",
+   "rank_inputs": {
+    "type_weight": 2,
+    "size_kind": null,
+    "size_value": null,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "unmatched: best 7237 0.57"
+  },
+  {
+   "id": "b74623143fa00ff8",
+   "first_seen_utc": "2026-11-17T11:53:23Z",
+   "last_seen_utc": "2026-11-17",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/17/solarvest-1h27-net-profit-jumps-27-9-to-rm44-3-million/?utm_source=rss&utm_medium=rss&utm_campaign=solarvest-1h27-net-profit-jumps-27-9-to-rm44-3-million",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/17/solarvest-1h27-net-profit-jumps-27-9-to-rm44-3-million/?utm_source=rss&utm_medium=rss&utm_campaign=solarvest-1h27-net-profit-jumps-27-9-to-rm44-3-million"
+   ],
+   "headline": "Solarvest 1H27 Net Profit Jumps 27.9% To RM44.3 Million",
+   "published": "2026-11-17T11:24:23Z",
+   "type": "results",
+   "tag": null,
+   "company_name": "Solarvest Holdings Bhd",
+   "code": "0215",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 3.58,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "results jump, 27.9% (headline only, numbers not checked); code 0215 by exact",
+   "status": "ongoing",
+   "raw_snippet": "Solarvest Holdings Bhd recorded a 27.9% year-on-year increase in net profit to RM44.3 million for the first half ended Sept 30, 2026 (1H27), from RM34.6 million a year earlier, driven by stronger project execution and higher contributions from its clean energy business. Revenue rose 33.8% to RM411.1",
+   "rank_inputs": null,
+   "code_match": "exact"
+  },
+  {
+   "id": "669912e6e4e4e082",
+   "first_seen_utc": "2026-11-17T11:53:23Z",
+   "last_seen_utc": "2026-11-17",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday",
+    "thesun"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/17/vantris-energys-jv-secures-rm1-7-billion-offshore-contract-from-petrobas/?utm_source=rss&utm_medium=rss&utm_campaign=vantris-energys-jv-secures-rm1-7-billion-offshore-contract-from-petrobas",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/17/vantris-energys-jv-secures-rm1-7-billion-offshore-contract-from-petrobas/?utm_source=rss&utm_medium=rss&utm_campaign=vantris-energys-jv-secures-rm1-7-billion-offshore-contract-from-petrobas",
+    "https://thesun.my/business/vantris-energy-jv-secures-rm1-7b-petrobras-contract-in-brazil/"
+   ],
+   "headline": "Vantris Energy’s JV Secures RM1.7 Billion Offshore Contract From Petrobas",
+   "published": "2026-11-17T10:37:40Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "Vantris Energy Bhd",
+   "code": "5218",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 1700.0,
+   "last_close_rm": 0.25,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM1700m",
+   "status": "ongoing",
+   "raw_snippet": "Vantris Energy Bhd has secured a US$410 million (RM1.7 billion) contract through its joint venture operations in Brazil for the provision of pipe-laying support vessel (PLSV) services to Brazilian state-owned oil giant Petrobras. The group said the contract was awarded to Seagems Offshore Ltda, a su",
+   "rank_inputs": null,
+   "code_match": "name"
+  },
+  {
+   "id": "21b1084b2a8e1016",
+   "first_seen_utc": "2026-11-17T11:53:23Z",
+   "last_seen_utc": "2026-11-17",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/11/17/oil-and-gas-firm-steel-hawk-awarded-rm59-million-housing-development-contract-in-perak/?utm_source=rss&utm_medium=rss&utm_campaign=oil-and-gas-firm-steel-hawk-awarded-rm59-million-housing-development-contract-in-perak",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/11/17/oil-and-gas-firm-steel-hawk-awarded-rm59-million-housing-development-contract-in-perak/?utm_source=rss&utm_medium=rss&utm_campaign=oil-and-gas-firm-steel-hawk-awarded-rm59-million-housing-development-contract-in-perak"
+   ],
+   "headline": "Oil And Gas Firm, Steel Hawk Awarded RM59 Million Housing Development Contract In Perak",
+   "published": "2026-11-17T10:03:34Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "Steel Hawk Bhd",
+   "code": "0320",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 59.0,
+   "last_close_rm": 0.07,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "contract/order win, RM59m, code unmatched; code 0320 by exact",
+   "status": "ongoing",
+   "raw_snippet": "Oil and gas pipes company, Steel Hawk Bhd has secured a RM59.24 million turnkey engineering, procurement, construction and commissioning (EPCC) contract for four phases of the Chemor Kayangan housing development in Kinta, Perak. The group said its wholly-owned subsidiary, Steel Hawk Engineering Sdn ",
+   "rank_inputs": null,
+   "code_match": "exact"
+  },
+  {
+   "id": "1155d1c5f70622da",
+   "first_seen_utc": "2026-11-17T11:53:23Z",
+   "last_seen_utc": "2026-11-17",
+   "source": "google_news",
+   "sources": [
+    "google_news"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZS3pDTVhoUGdMU3lLSXBDdzZhb1Y1V183bEl2NjRUTnJ2aVhVak1vRmZPRVdZc3B1eUFzLWZnTXV0WEtyZDdHMEFNdDl3LXNtTUxj?oc=5",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZS3pDTVhoUGdMU3lLSXBDdzZhb1Y1V183bEl2NjRUTnJ2aVhVak1vRmZPRVdZc3B1eUFzLWZnTXV0WEtyZDdHMEFNdDl3LXNtTUxj?oc=5"
+   ],
+   "headline": "Epicon shareholders advised to back purchase of 60% stake in Lagenda units despite dilution",
+   "published": "2026-11-16T08:35:00Z",
+   "type": "deal_premium",
+   "tag": null,
+   "company_name": "Lagenda Properties Bhd",
+   "code": "7179",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": 60.0,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": null,
+   "last_close_rm": 1.42,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "stake deal but no price per share in the text",
+   "status": "ongoing",
+   "raw_snippet": "Epicon shareholders advised to back purchase of 60% stake in Lagenda units despite dilution",
+   "rank_inputs": null,
+   "code_match": "name"
+  }
+ ],
+ "risk": [
+  {
+   "id": "913ffc1759a61e48",
+   "risk": "pn17",
+   "code": "5040",
+   "company_name": "Meridian Bhd",
+   "headline": "PRACTICE NOTE 17 / GUIDANCE NOTE 3 : OTHERS",
+   "url": "https://www.klsescreener.com/v2/announcements/view/11715289",
+   "published": "2026-12-03T11:19:00Z",
+   "first_seen_utc": "2026-12-03T13:18:00Z"
+  }
+ ]
+}
