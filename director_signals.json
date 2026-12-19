@@ -1,0 +1,3532 @@
+{
+ "as_of": "2026-12-19",
+ "window_days": 30,
+ "signals": [
+  {
+   "company": "LIM SEONG HAI CAPITAL BERHAD",
+   "code": "0351",
+   "buys": [
+    {
+     "date": "2026-12-18",
+     "director": "DATUK LIM KENG GUAN",
+     "qty": 5100,
+     "rm": 6171.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3737010"
+    },
+    {
+     "date": "2026-12-17",
+     "director": "DATUK LIM KENG GUAN",
+     "qty": 11000,
+     "rm": 13200.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736500"
+    },
+    {
+     "date": "2026-12-16",
+     "director": "DATUK LIM KENG GUAN",
+     "qty": 15000,
+     "rm": 18000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736088"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "DATUK LIM KENG GUAN",
+     "qty": 17000,
+     "rm": 19890.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735197"
+    },
+    {
+     "date": "2026-12-11",
+     "director": "MR LIM DING SHYONG",
+     "qty": 6000,
+     "rm": 7248.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734578"
+    },
+    {
+     "date": "2026-11-26",
+     "director": "MR LIM DING SHYONG",
+     "qty": 40000,
+     "rm": 46560.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3729366"
+    },
+    {
+     "date": "2026-11-23",
+     "director": "DATUK LIM KENG GUAN",
+     "qty": 39800,
+     "rm": 46168.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3727235"
+    }
+   ],
+   "directors": 2,
+   "big_buy": false,
+   "value_unknown": 0,
+   "total_rm": 157237,
+   "last_buy": "2026-12-18"
+  },
+  {
+   "company": "BERMAZ AUTO BERHAD",
+   "code": "5248",
+   "buys": [
+    {
+     "date": "2026-12-18",
+     "director": "DATO' SRI LEE KOK CHUAN",
+     "qty": 85400,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3736972"
+    },
+    {
+     "date": "2026-12-18",
+     "director": "TAN SRI DATO' SRI YEOH CHOON SAN",
+     "qty": 85400,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3736971"
+    },
+    {
+     "date": "2026-12-15",
+     "director": "DATO' SRI LEE KOK CHUAN",
+     "qty": 50000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3735578"
+    },
+    {
+     "date": "2026-12-15",
+     "director": "TAN SRI DATO' SRI YEOH CHOON SAN",
+     "qty": 50000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3735579"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "DATO' SRI LEE KOK CHUAN",
+     "qty": 60000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3734323"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "TAN SRI DATO' SRI YEOH CHOON SAN",
+     "qty": 60000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3734322"
+    },
+    {
+     "date": "2026-12-01",
+     "director": "TAN SRI DATO' SRI YEOH CHOON SAN",
+     "qty": 80000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3731320"
+    },
+    {
+     "date": "2026-12-01",
+     "director": "DATO' SRI LEE KOK CHUAN",
+     "qty": 80000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3731319"
+    },
+    {
+     "date": "2026-11-23",
+     "director": "DATO' SRI LEE KOK CHUAN",
+     "qty": 150000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3727205"
+    },
+    {
+     "date": "2026-11-23",
+     "director": "TAN SRI DATO' SRI YEOH CHOON SAN",
+     "qty": 250000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3727204"
+    }
+   ],
+   "directors": 2,
+   "big_buy": false,
+   "value_unknown": 10,
+   "total_rm": 0,
+   "last_buy": "2026-12-18"
+  },
+  {
+   "company": "GLOMAC BERHAD",
+   "code": "5020",
+   "buys": [
+    {
+     "date": "2026-12-18",
+     "director": "TAN SRI DATO' MOHAMED MANSOR BIN FATEH DIN",
+     "qty": 5000,
+     "rm": 1450.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3736960"
+    },
+    {
+     "date": "2026-12-18",
+     "director": "DATUK SERI FATEH ISKANDAR BIN TAN SRI DATO' MOHAMED MANSOR",
+     "qty": 5000,
+     "rm": 1450.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3736957"
+    },
+    {
+     "date": "2026-12-18",
+     "director": "ENCIK FATEH IDZHAM BIN DATUK SERI FATEH ISKANDAR",
+     "qty": 5000,
+     "rm": 1450.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3736955"
+    },
+    {
+     "date": "2026-12-15",
+     "director": "DATUK SERI FATEH ISKANDAR BIN TAN SRI DATO' MOHAMED MANSOR",
+     "qty": 3000,
+     "rm": 900.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3735705"
+    },
+    {
+     "date": "2026-12-15",
+     "director": "TAN SRI DATO' MOHAMED MANSOR BIN FATEH DIN",
+     "qty": 3000,
+     "rm": 900.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3735702"
+    },
+    {
+     "date": "2026-12-15",
+     "director": "ENCIK FATEH IDZHAM BIN DATUK SERI FATEH ISKANDAR",
+     "qty": 3000,
+     "rm": 900.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3735701"
+    },
+    {
+     "date": "2026-12-09",
+     "director": "DATUK SERI FATEH ISKANDAR BIN TAN SRI DATO' MOHAMED MANSOR",
+     "qty": 5000,
+     "rm": 1450.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3733852"
+    },
+    {
+     "date": "2026-12-09",
+     "director": "ENCIK FATEH IDZHAM BIN DATUK SERI FATEH ISKANDAR",
+     "qty": 5000,
+     "rm": 1450.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3733850"
+    },
+    {
+     "date": "2026-12-09",
+     "director": "TAN SRI DATO' MOHAMED MANSOR BIN FATEH DIN",
+     "qty": 5000,
+     "rm": 1450.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3733849"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "TAN SRI DATO' MOHAMED MANSOR BIN FATEH DIN",
+     "qty": 3000,
+     "rm": 885.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3732445"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "DATUK SERI FATEH ISKANDAR BIN TAN SRI DATO' MOHAMED MANSOR",
+     "qty": 3000,
+     "rm": 885.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3732444"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "ENCIK FATEH IDZHAM BIN DATUK SERI FATEH ISKANDAR",
+     "qty": 3000,
+     "rm": 885.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3732441"
+    },
+    {
+     "date": "2026-12-02",
+     "director": "ENCIK FATEH IDZHAM BIN DATUK SERI FATEH ISKANDAR",
+     "qty": 10000,
+     "rm": 2950.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3731797"
+    },
+    {
+     "date": "2026-12-02",
+     "director": "DATUK SERI FATEH ISKANDAR BIN TAN SRI DATO' MOHAMED MANSOR",
+     "qty": 10000,
+     "rm": 2950.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3731792"
+    },
+    {
+     "date": "2026-12-02",
+     "director": "TAN SRI DATO' MOHAMED MANSOR BIN FATEH DIN",
+     "qty": 3000,
+     "rm": 915.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3731793"
+    },
+    {
+     "date": "2026-11-26",
+     "director": "DATUK SERI FATEH ISKANDAR BIN TAN SRI DATO' MOHAMED MANSOR",
+     "qty": 6000,
+     "rm": 1830.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3728760"
+    },
+    {
+     "date": "2026-11-26",
+     "director": "ENCIK FATEH IDZHAM BIN DATUK SERI FATEH ISKANDAR",
+     "qty": 6000,
+     "rm": 1830.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3728757"
+    },
+    {
+     "date": "2026-11-26",
+     "director": "TAN SRI DATO' MOHAMED MANSOR BIN FATEH DIN",
+     "qty": 6000,
+     "rm": 1830.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3728754"
+    }
+   ],
+   "directors": 3,
+   "big_buy": false,
+   "value_unknown": 0,
+   "total_rm": 26360,
+   "last_buy": "2026-12-18"
+  },
+  {
+   "company": "KHEE SAN BERHAD",
+   "code": "6203",
+   "buys": [
+    {
+     "date": "2026-12-18",
+     "director": "MR YONG LOONG CHEN",
+     "qty": 400000,
+     "rm": 44000.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3736918"
+    },
+    {
+     "date": "2026-12-18",
+     "director": "MR EDWARD TAN JUAN PENG",
+     "qty": 360500,
+     "rm": 38825.85,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3736919"
+    },
+    {
+     "date": "2026-12-17",
+     "director": "MR YONG LOONG CHEN",
+     "qty": 300000,
+     "rm": 33000.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3736322"
+    },
+    {
+     "date": "2026-12-15",
+     "director": "MR EDWARD TAN JUAN PENG",
+     "qty": 50000,
+     "rm": 5500.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3735617"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "MR EDWARD TAN JUAN PENG",
+     "qty": 300000,
+     "rm": 33000.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3734952"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "MR EDWARD TAN JUAN PENG",
+     "qty": 200000,
+     "rm": 22000.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3734237"
+    },
+    {
+     "date": "2026-12-02",
+     "director": "MR EDWARD TAN JUAN PENG",
+     "qty": 4000000,
+     "rm": 400000.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3731774"
+    },
+    {
+     "date": "2026-11-23",
+     "director": "MR EDWARD TAN JUAN PENG",
+     "qty": 450000,
+     "rm": 47250.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3727251"
+    }
+   ],
+   "directors": 2,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 623576,
+   "last_buy": "2026-12-18"
+  },
+  {
+   "company": "DANCOMECH HOLDINGS BERHAD",
+   "code": "5276",
+   "buys": [
+    {
+     "date": "2026-12-18",
+     "director": "MR AIK CWO SHING",
+     "qty": 134900,
+     "rm": 39121.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736905"
+    },
+    {
+     "date": "2026-12-18",
+     "director": "MR AIK SWEE TONG",
+     "qty": 134900,
+     "rm": 39121.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736904"
+    },
+    {
+     "date": "2026-12-16",
+     "director": "MR AIK SWEE TONG",
+     "qty": 65000,
+     "rm": 18200.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736019"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "MR AIK SWEE TONG",
+     "qty": 500000,
+     "rm": 142500.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3733070"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "MR AIK CWO SHING",
+     "qty": 500000,
+     "rm": 142500.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3733069"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "MR AIK SWEE TONG",
+     "qty": 28800,
+     "rm": 8064.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732676"
+    },
+    {
+     "date": "2026-11-24",
+     "director": "MR AIK SWEE TONG",
+     "qty": 450000,
+     "rm": 128250.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3727796"
+    },
+    {
+     "date": "2026-11-24",
+     "director": "MR AIK CWO SHING",
+     "qty": 450000,
+     "rm": 128250.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3727797"
+    }
+   ],
+   "directors": 2,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 646006,
+   "last_buy": "2026-12-18"
+  },
+  {
+   "company": "SCIENTEX BERHAD",
+   "code": "4731",
+   "buys": [
+    {
+     "date": "2026-12-18",
+     "director": "MR LIM PENG CHEONG",
+     "qty": 92900,
+     "rm": 287990.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736883"
+    },
+    {
+     "date": "2026-12-18",
+     "director": "MR LIM PENG JIN",
+     "qty": 92900,
+     "rm": 287990.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736884"
+    }
+   ],
+   "directors": 2,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 575980,
+   "last_buy": "2026-12-18"
+  },
+  {
+   "company": "EITA RESOURCES BERHAD",
+   "code": "5208",
+   "buys": [
+    {
+     "date": "2026-12-18",
+     "director": "MR LIM JOO SWEE",
+     "qty": 10000,
+     "rm": 5831.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3736843"
+    },
+    {
+     "date": "2026-12-17",
+     "director": "MR LIM JOO SWEE",
+     "qty": 9000,
+     "rm": 5130.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3736523"
+    },
+    {
+     "date": "2026-12-17",
+     "director": "MR CHONG YOKE PENG",
+     "qty": 30000,
+     "rm": 17400.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3736466"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "MR CHONG YOKE PENG",
+     "qty": 20000,
+     "rm": 12000.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3734220"
+    }
+   ],
+   "directors": 2,
+   "big_buy": false,
+   "value_unknown": 0,
+   "total_rm": 40361,
+   "last_buy": "2026-12-18"
+  },
+  {
+   "company": "P.A. RESOURCES BERHAD",
+   "code": "7225",
+   "buys": [
+    {
+     "date": "2026-12-18",
+     "director": "TAN SRI LAU KUAN KAM",
+     "qty": 300,
+     "rm": 0.17,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3736833"
+    },
+    {
+     "date": "2026-12-15",
+     "director": "TAN SRI LAU KUAN KAM",
+     "qty": 559600,
+     "rm": 97930.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735584"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "TAN SRI LAU KUAN KAM",
+     "qty": 1000000,
+     "rm": 170000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734171"
+    },
+    {
+     "date": "2026-12-02",
+     "director": "TAN SRI LAU KUAN KAM",
+     "qty": 800000,
+     "rm": 148000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731658"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 415930,
+   "last_buy": "2026-12-18"
+  },
+  {
+   "company": "WTK HOLDINGS BERHAD",
+   "code": "4243",
+   "buys": [
+    {
+     "date": "2026-12-18",
+     "director": "DATO' SRI PATRICK WONG HAW YEONG",
+     "qty": 520700,
+     "rm": 420610.55,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3736798"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 420611,
+   "last_buy": "2026-12-18"
+  },
+  {
+   "company": "UNITED MALACCA BERHAD",
+   "code": "2593",
+   "buys": [
+    {
+     "date": "2026-12-18",
+     "director": "MR TEE CHENG HUA",
+     "qty": 87000,
+     "rm": 530700.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736766"
+    },
+    {
+     "date": "2026-12-17",
+     "director": "MR TEE CHENG HUA",
+     "qty": 12300,
+     "rm": 75030.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736499"
+    },
+    {
+     "date": "2026-12-16",
+     "director": "MR TEE CHENG HUA",
+     "qty": 2600,
+     "rm": 15860.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735855"
+    },
+    {
+     "date": "2026-12-15",
+     "director": "MR TEE CHENG HUA",
+     "qty": 12600,
+     "rm": 76860.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735482"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "MR TEE CHENG HUA",
+     "qty": 5400,
+     "rm": 32940.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734998"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "MR TEE CHENG HUA",
+     "qty": 6600,
+     "rm": 40260.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734214"
+    },
+    {
+     "date": "2026-12-09",
+     "director": "MR TEE CHENG HUA",
+     "qty": 2800,
+     "rm": 17080.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3733766"
+    },
+    {
+     "date": "2026-12-08",
+     "director": "MR TEE CHENG HUA",
+     "qty": 4000,
+     "rm": 24400.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3733330"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "MR TEE CHENG HUA",
+     "qty": 22300,
+     "rm": 136030.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732722"
+    },
+    {
+     "date": "2026-12-03",
+     "director": "MR TEE CHENG HUA",
+     "qty": 74000,
+     "rm": 450956.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732203"
+    },
+    {
+     "date": "2026-12-02",
+     "director": "MR TEE CHENG HUA",
+     "qty": 109600,
+     "rm": 668012.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731755"
+    },
+    {
+     "date": "2026-12-01",
+     "director": "MR TEE CHENG HUA",
+     "qty": 61100,
+     "rm": 372037.9,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731334"
+    },
+    {
+     "date": "2026-11-30",
+     "director": "MR TEE CHENG HUA",
+     "qty": 95500,
+     "rm": 580640.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3730778"
+    },
+    {
+     "date": "2026-11-27",
+     "director": "MR TEE CHENG HUA",
+     "qty": 5000,
+     "rm": 30400.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3729997"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 3051206,
+   "last_buy": "2026-12-18"
+  },
+  {
+   "company": "UNISEM (M) BERHAD",
+   "code": "5005",
+   "buys": [
+    {
+     "date": "2026-12-18",
+     "director": "MR JOHN CHIA SIN TET",
+     "qty": 55000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3736637"
+    },
+    {
+     "date": "2026-12-17",
+     "director": "MR FRANCIS CHIA MONG TET",
+     "qty": 50000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3736160"
+    },
+    {
+     "date": "2026-12-17",
+     "director": "MR JOHN CHIA SIN TET",
+     "qty": 35000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3736152"
+    },
+    {
+     "date": "2026-12-15",
+     "director": "MR JOHN CHIA SIN TET",
+     "qty": 35000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3735321"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "MADAM TEH MUY CH'NG",
+     "qty": 5000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3734838"
+    },
+    {
+     "date": "2026-12-11",
+     "director": "MR JOHN CHIA SIN TET",
+     "qty": 75000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3734432"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "MR JOHN CHIA SIN TET",
+     "qty": 75000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3734018"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "MR FRANCIS CHIA MONG TET",
+     "qty": 10000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3734017"
+    },
+    {
+     "date": "2026-12-09",
+     "director": "MR FRANCIS CHIA MONG TET",
+     "qty": 30000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3733612"
+    },
+    {
+     "date": "2026-12-09",
+     "director": "MR JOHN CHIA SIN TET",
+     "qty": 90000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3733611"
+    },
+    {
+     "date": "2026-12-08",
+     "director": "MR JOHN CHIA SIN TET",
+     "qty": 63000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3733210"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "MR JOHN CHIA SIN TET",
+     "qty": 40000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3732799"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "MR JOHN CHIA SIN TET",
+     "qty": 35000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3732384"
+    },
+    {
+     "date": "2026-12-03",
+     "director": "MR JOHN CHIA SIN TET",
+     "qty": 15000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3731905"
+    },
+    {
+     "date": "2026-12-02",
+     "director": "MR JOHN CHIA SIN TET",
+     "qty": 50000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3731539"
+    },
+    {
+     "date": "2026-11-26",
+     "director": "MR JOHN CHIA SIN TET",
+     "qty": 35000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3728741"
+    },
+    {
+     "date": "2026-11-25",
+     "director": "MR JOHN CHIA SIN TET",
+     "qty": 48000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3728078"
+    },
+    {
+     "date": "2026-11-24",
+     "director": "MR JOHN CHIA SIN TET",
+     "qty": 35000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3727406"
+    },
+    {
+     "date": "2026-11-23",
+     "director": "MR JOHN CHIA SIN TET",
+     "qty": 40000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3726880"
+    },
+    {
+     "date": "2026-11-23",
+     "director": "MADAM TEH MUY CH'NG",
+     "qty": 9000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3726879"
+    }
+   ],
+   "directors": 3,
+   "big_buy": false,
+   "value_unknown": 20,
+   "total_rm": 0,
+   "last_buy": "2026-12-18"
+  },
+  {
+   "company": "AMS ADVANCED MATERIAL BERHAD",
+   "code": "0399",
+   "buys": [
+    {
+     "date": "2026-12-17",
+     "director": "MR KEH TENG YANG",
+     "qty": 404400,
+     "rm": 131834.4,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736512"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "MR KEH TENG YANG",
+     "qty": 430000,
+     "rm": 147060.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732478"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 278894,
+   "last_buy": "2026-12-17"
+  },
+  {
+   "company": "MEGA FIRST CORPORATION BERHAD",
+   "code": "3069",
+   "buys": [
+    {
+     "date": "2026-12-17",
+     "director": "GOH NAN KIOH",
+     "qty": 32000,
+     "rm": 84416.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736470"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "GOH NAN KIOH",
+     "qty": 68100,
+     "rm": 181418.4,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735079"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "GOH NAN KIOH",
+     "qty": 100000,
+     "rm": 275700.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734267"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "GOH NAN KIOH",
+     "qty": 175000,
+     "rm": 480550.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732608"
+    },
+    {
+     "date": "2026-12-02",
+     "director": "GOH NAN KIOH",
+     "qty": 84000,
+     "rm": 231672.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731713"
+    },
+    {
+     "date": "2026-11-27",
+     "director": "GOH NAN KIOH",
+     "qty": 73200,
+     "rm": 196176.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3730066"
+    },
+    {
+     "date": "2026-11-24",
+     "director": "GOH NAN KIOH",
+     "qty": 40800,
+     "rm": 109833.6,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3727718"
+    },
+    {
+     "date": "2026-11-23",
+     "director": "GOH NAN KIOH",
+     "qty": 70700,
+     "rm": 188627.6,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3727191"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 1748394,
+   "last_buy": "2026-12-17"
+  },
+  {
+   "company": "AIZO GROUP BERHAD",
+   "code": "7219",
+   "buys": [
+    {
+     "date": "2026-12-17",
+     "director": "MR LO LING",
+     "qty": 3000000,
+     "rm": 150000.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3736465"
+    },
+    {
+     "date": "2026-12-11",
+     "director": "MR LO LING",
+     "qty": 382700,
+     "rm": 19135.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3734624"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 169135,
+   "last_buy": "2026-12-17"
+  },
+  {
+   "company": "MCLEAN TECHNOLOGIES BERHAD",
+   "code": "0167",
+   "buys": [
+    {
+     "date": "2026-12-17",
+     "director": "DATUK DR TERENCE TEA YEOK KIAN",
+     "qty": 244600,
+     "rm": 141623.4,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736402"
+    },
+    {
+     "date": "2026-12-16",
+     "director": "DATUK DR TERENCE TEA YEOK KIAN",
+     "qty": 187200,
+     "rm": 106704.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735994"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "DATUK DR TERENCE TEA YEOK KIAN",
+     "qty": 219500,
+     "rm": 127749.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735209"
+    },
+    {
+     "date": "2026-12-11",
+     "director": "DATUK DR TERENCE TEA YEOK KIAN",
+     "qty": 166900,
+     "rm": 97469.6,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734564"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "DATUK DR TERENCE TEA YEOK KIAN",
+     "qty": 50000,
+     "rm": 29250.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734247"
+    },
+    {
+     "date": "2026-11-30",
+     "director": "DATUK DR TERENCE TEA YEOK KIAN",
+     "qty": 400000,
+     "rm": 220800.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3730952"
+    },
+    {
+     "date": "2026-11-27",
+     "director": "DATUK DR TERENCE TEA YEOK KIAN",
+     "qty": 525000,
+     "rm": 305550.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3730094"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 1029146,
+   "last_buy": "2026-12-17"
+  },
+  {
+   "company": "GUH HOLDINGS BERHAD",
+   "code": "3247",
+   "buys": [
+    {
+     "date": "2026-12-17",
+     "director": "DATUK SERI KENNETH H'NG BAK TEE",
+     "qty": 126700,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3736397"
+    },
+    {
+     "date": "2026-12-16",
+     "director": "DATUK SERI KENNETH H'NG BAK TEE",
+     "qty": 38700,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3735866"
+    },
+    {
+     "date": "2026-12-15",
+     "director": "DATUK SERI KENNETH H'NG BAK TEE",
+     "qty": 189000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3735510"
+    },
+    {
+     "date": "2026-12-11",
+     "director": "DATIN SERI JESSICA H'NG HSIEH LING",
+     "qty": 393800,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3734609"
+    },
+    {
+     "date": "2026-12-11",
+     "director": "TAN SRI DATO' SERI H'NG BOK SAN",
+     "qty": 393800,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3734604"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "DATIN SERI JESSICA H'NG HSIEH LING",
+     "qty": 953200,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3734308"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "TAN SRI DATO' SERI H'NG BOK SAN",
+     "qty": 953200,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3734301"
+    },
+    {
+     "date": "2026-12-01",
+     "director": "TAN SRI DATO' SERI H'NG BOK SAN",
+     "qty": 855800,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3731427"
+    },
+    {
+     "date": "2026-12-01",
+     "director": "DATIN SERI JESSICA H'NG HSIEH LING",
+     "qty": 855800,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3731421"
+    }
+   ],
+   "directors": 3,
+   "big_buy": false,
+   "value_unknown": 9,
+   "total_rm": 0,
+   "last_buy": "2026-12-17"
+  },
+  {
+   "company": "CENTRAL GLOBAL BERHAD",
+   "code": "8052",
+   "buys": [
+    {
+     "date": "2026-12-17",
+     "director": "MR LEE CHEE VUI",
+     "qty": 160000,
+     "rm": 143200.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736394"
+    },
+    {
+     "date": "2026-12-16",
+     "director": "MR LEE CHEE VUI",
+     "qty": 102000,
+     "rm": 91290.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736052"
+    },
+    {
+     "date": "2026-12-11",
+     "director": "MR LEE CHEE VUI",
+     "qty": 4864300,
+     "rm": 4353548.5,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734676"
+    },
+    {
+     "date": "2026-12-09",
+     "director": "MR CHEW HIAN TAT",
+     "qty": 216000,
+     "rm": 193320.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3733868"
+    },
+    {
+     "date": "2026-12-09",
+     "director": "MR LEE CHEE VUI",
+     "qty": 687000,
+     "rm": 614865.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3733866"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "MR CHEW HIAN TAT",
+     "qty": 92000,
+     "rm": 79580.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732988"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "MR LEE CHEE VUI",
+     "qty": 5057000,
+     "rm": 4374305.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732987"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "MR LEE CHEE VUI",
+     "qty": 580000,
+     "rm": 501700.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732684"
+    },
+    {
+     "date": "2026-12-03",
+     "director": "MR CHEW HIAN TAT",
+     "qty": 12000,
+     "rm": 10380.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732120"
+    },
+    {
+     "date": "2026-12-02",
+     "director": "MR LEE CHEE VUI",
+     "qty": 18000,
+     "rm": 15570.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731727"
+    },
+    {
+     "date": "2026-11-30",
+     "director": "MR CHEW HIAN TAT",
+     "qty": 2000,
+     "rm": 1730.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3730827"
+    },
+    {
+     "date": "2026-11-30",
+     "director": "MR LEE CHEE VUI",
+     "qty": 5980000,
+     "rm": 5172700.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3730825"
+    },
+    {
+     "date": "2026-11-27",
+     "director": "MR LEE CHEE VUI",
+     "qty": 20000,
+     "rm": 17300.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3729922"
+    },
+    {
+     "date": "2026-11-27",
+     "director": "MR CHEW HIAN TAT",
+     "qty": 299000,
+     "rm": 258635.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3729919"
+    },
+    {
+     "date": "2026-11-24",
+     "director": "MR LEE CHEE VUI",
+     "qty": 2200000,
+     "rm": 1903000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3727583"
+    },
+    {
+     "date": "2026-11-23",
+     "director": "MR LEE CHEE VUI",
+     "qty": 5630000,
+     "rm": 4856438.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3726988"
+    }
+   ],
+   "directors": 2,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 22587562,
+   "last_buy": "2026-12-17"
+  },
+  {
+   "company": "OGX GROUP BERHAD",
+   "code": "0395",
+   "buys": [
+    {
+     "date": "2026-12-17",
+     "director": "MR TAN SUAN LOONG",
+     "qty": 200000,
+     "rm": 69200.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736379"
+    },
+    {
+     "date": "2026-12-17",
+     "director": "MR TAN TING FONG",
+     "qty": 200000,
+     "rm": 69200.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736380"
+    },
+    {
+     "date": "2026-12-16",
+     "director": "MR TAN TING FONG",
+     "qty": 53300,
+     "rm": 17589.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735915"
+    }
+   ],
+   "directors": 2,
+   "big_buy": false,
+   "value_unknown": 0,
+   "total_rm": 155989,
+   "last_buy": "2026-12-17"
+  },
+  {
+   "company": "AGX GROUP BERHAD",
+   "code": "0299",
+   "buys": [
+    {
+     "date": "2026-12-17",
+     "director": "MR PENU MARK",
+     "qty": 323200,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3736365"
+    },
+    {
+     "date": "2026-12-15",
+     "director": "DATO' PONNUDORAI A/L PERIASAMY",
+     "qty": 281000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3735406"
+    }
+   ],
+   "directors": 2,
+   "big_buy": false,
+   "value_unknown": 2,
+   "total_rm": 0,
+   "last_buy": "2026-12-17"
+  },
+  {
+   "company": "MYDCD BERHAD",
+   "code": "0482",
+   "buys": [
+    {
+     "date": "2026-12-17",
+     "director": "MR OW YONG MIN CHE",
+     "qty": 200000,
+     "rm": 91500.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3736319"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "MR YEW KIM KEONG",
+     "qty": 100000,
+     "rm": 45500.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3735002"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "MR OW YONG MIN CHE",
+     "qty": 300000,
+     "rm": 136500.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3735001"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "MR OW YONG MIN CHE",
+     "qty": 200000,
+     "rm": 93000.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3734185"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "MR YEW KIM KEONG",
+     "qty": 200000,
+     "rm": 92000.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3734183"
+    },
+    {
+     "date": "2026-12-08",
+     "director": "MR OW YONG MIN CHE",
+     "qty": 500000,
+     "rm": 239500.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3733297"
+    },
+    {
+     "date": "2026-12-08",
+     "director": "MR YEW KIM KEONG",
+     "qty": 100000,
+     "rm": 47000.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3733296"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "MR YEW KIM KEONG",
+     "qty": 39700,
+     "rm": 19453.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3732627"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "MR OW YONG MIN CHE",
+     "qty": 500000,
+     "rm": 238500.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3732626"
+    },
+    {
+     "date": "2026-12-01",
+     "director": "MR OW YONG MIN CHE",
+     "qty": 964300,
+     "rm": 455438.89,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3731288"
+    },
+    {
+     "date": "2026-11-27",
+     "director": "MR YEW KIM KEONG",
+     "qty": 200000,
+     "rm": 106000.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3730301"
+    },
+    {
+     "date": "2026-11-27",
+     "director": "MR OW YONG MIN CHE",
+     "qty": 500000,
+     "rm": 272000.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3730299"
+    },
+    {
+     "date": "2026-11-24",
+     "director": "MR OW YONG MIN CHE",
+     "qty": 500000,
+     "rm": 258500.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3727589"
+    },
+    {
+     "date": "2026-11-24",
+     "director": "MR YEW KIM KEONG",
+     "qty": 86900,
+     "rm": 46057.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3727587"
+    }
+   ],
+   "directors": 2,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 2140949,
+   "last_buy": "2026-12-17"
+  },
+  {
+   "company": "EDARAN BERHAD",
+   "code": "5036",
+   "buys": [
+    {
+     "date": "2026-12-17",
+     "director": "ENCIK FAZLAN AZRI BIN TAJUDIN",
+     "qty": 10800,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3736206"
+    },
+    {
+     "date": "2026-12-16",
+     "director": "ENCIK FAZLAN AZRI BIN TAJUDIN",
+     "qty": 170600,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3735864"
+    },
+    {
+     "date": "2026-12-11",
+     "director": "ENCIK AHMAD YASRI BIN MOHD HASHIM @ MOHD HASSAN",
+     "qty": 50000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3734483"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "ENCIK FAZLAN AZRI BIN TAJUDIN",
+     "qty": 42000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3734039"
+    },
+    {
+     "date": "2026-12-09",
+     "director": "ENCIK FAZLAN AZRI BIN TAJUDIN",
+     "qty": 100000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3733661"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "ENCIK FAZLAN AZRI BIN TAJUDIN",
+     "qty": 100000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3732402"
+    }
+   ],
+   "directors": 2,
+   "big_buy": false,
+   "value_unknown": 6,
+   "total_rm": 0,
+   "last_buy": "2026-12-17"
+  },
+  {
+   "company": "MAGNI-TECH INDUSTRIES BERHAD",
+   "code": "7087",
+   "buys": [
+    {
+     "date": "2026-12-17",
+     "director": "TAN SRI DATO' SERI TAN KOK PING",
+     "qty": 10000,
+     "rm": 13800.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736198"
+    },
+    {
+     "date": "2026-12-11",
+     "director": "MR TAN POAY SENG",
+     "qty": 190000,
+     "rm": 262808.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734444"
+    },
+    {
+     "date": "2026-12-09",
+     "director": "MR TAN POAY SENG",
+     "qty": 70900,
+     "rm": 101387.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3733689"
+    },
+    {
+     "date": "2026-11-25",
+     "director": "MR TAN POAY SENG",
+     "qty": 69100,
+     "rm": 98813.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3728288"
+    },
+    {
+     "date": "2026-11-23",
+     "director": "MR TAN POAY SENG",
+     "qty": 65100,
+     "rm": 94538.22,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3726935"
+    }
+   ],
+   "directors": 2,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 571346,
+   "last_buy": "2026-12-17"
+  },
+  {
+   "company": "FM GLOBAL LOGISTICS HOLDINGS BERHAD",
+   "code": "7210",
+   "buys": [
+    {
+     "date": "2026-12-17",
+     "director": "MR ONG LOOI CHAI",
+     "qty": 12000,
+     "rm": 7130.4,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736185"
+    },
+    {
+     "date": "2026-12-15",
+     "director": "MR ONG LOOI CHAI",
+     "qty": 20000,
+     "rm": 11900.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735479"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "MR ONG LOOI CHAI",
+     "qty": 34800,
+     "rm": 20880.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734951"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "MR ONG LOOI CHAI",
+     "qty": 168700,
+     "rm": 101220.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734088"
+    },
+    {
+     "date": "2026-12-09",
+     "director": "MR ONG LOOI CHAI",
+     "qty": 10000,
+     "rm": 5850.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3733785"
+    },
+    {
+     "date": "2026-12-02",
+     "director": "MR YANG HENG LAM",
+     "qty": 130000,
+     "rm": 77974.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731635"
+    },
+    {
+     "date": "2026-11-30",
+     "director": "MR YANG HENG LAM",
+     "qty": 300000,
+     "rm": 179812.5,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3730942"
+    },
+    {
+     "date": "2026-11-27",
+     "director": "MR YANG HENG LAM",
+     "qty": 250000,
+     "rm": 145543.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3730110"
+    }
+   ],
+   "directors": 2,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 550310,
+   "last_buy": "2026-12-17"
+  },
+  {
+   "company": "MM COMPUTER SYSTEMS BERHAD",
+   "code": "0456",
+   "buys": [
+    {
+     "date": "2026-12-16",
+     "director": "MR YOUNG YOONG CHANG",
+     "qty": 500000,
+     "rm": 165000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736082"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 165000,
+   "last_buy": "2026-12-16"
+  },
+  {
+   "company": "IOI CORPORATION BERHAD",
+   "code": "1961",
+   "buys": [
+    {
+     "date": "2026-12-16",
+     "director": "DATO' LEE YEOW CHOR",
+     "qty": 800000,
+     "rm": 3253600.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3736074"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "DATO' LEE YEOW CHOR",
+     "qty": 1000000,
+     "rm": 4099000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735007"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "DATO' LEE YEOW CHOR",
+     "qty": 2300000,
+     "rm": 9289700.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734239"
+    },
+    {
+     "date": "2026-12-08",
+     "director": "DATO' LEE YEOW CHOR",
+     "qty": 1800000,
+     "rm": 7498800.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3733357"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "DATO' LEE YEOW CHOR",
+     "qty": 150000,
+     "rm": 640050.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732603"
+    },
+    {
+     "date": "2026-11-25",
+     "director": "DATO' LEE YEOW CHOR",
+     "qty": 500000,
+     "rm": 2159000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3728189"
+    },
+    {
+     "date": "2026-11-24",
+     "director": "DATO' LEE YEOW CHOR",
+     "qty": 1100000,
+     "rm": 4753100.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3727616"
+    },
+    {
+     "date": "2026-11-23",
+     "director": "DATO' LEE YEOW CHOR",
+     "qty": 1100000,
+     "rm": 4781700.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3727218"
+    },
+    {
+     "date": "2026-11-23",
+     "director": "DATO' LEE YEOW CHOR",
+     "qty": 454400,
+     "rm": 1961190.4,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3727217"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 38436140,
+   "last_buy": "2026-12-16"
+  },
+  {
+   "company": "MATRIX CONCEPTS HOLDINGS BERHAD",
+   "code": "5236",
+   "buys": [
+    {
+     "date": "2026-12-16",
+     "director": "DATO' SERI LEE TIAN HOCK",
+     "qty": 721800,
+     "rm": 750672.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735826"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "DATO' SERI LEE TIAN HOCK",
+     "qty": 144000,
+     "rm": 141120.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734875"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "DATO' SERI LEE TIAN HOCK",
+     "qty": 550000,
+     "rm": 531300.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734061"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 1423092,
+   "last_buy": "2026-12-16"
+  },
+  {
+   "company": "GREATECH TECHNOLOGY BERHAD",
+   "code": "0208",
+   "buys": [
+    {
+     "date": "2026-12-16",
+     "director": "DATO' SERI TAN ENG KEE",
+     "qty": 310000,
+     "rm": 661850.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735813"
+    },
+    {
+     "date": "2026-12-15",
+     "director": "DATO' SERI TAN ENG KEE",
+     "qty": 1145600,
+     "rm": 2453875.2,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735431"
+    },
+    {
+     "date": "2026-12-02",
+     "director": "MR LIM CHIEN CH'ENG",
+     "qty": 10000,
+     "rm": 19870.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731570"
+    },
+    {
+     "date": "2026-12-01",
+     "director": "MR LIM CHIEN CH'ENG",
+     "qty": 10000,
+     "rm": 21400.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731193"
+    },
+    {
+     "date": "2026-12-01",
+     "director": "DATO' OOI BOON CHYE",
+     "qty": 400000,
+     "rm": 834000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731190"
+    },
+    {
+     "date": "2026-11-26",
+     "director": "DATO' SERI TAN ENG KEE",
+     "qty": 1456000,
+     "rm": 3319680.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3728950"
+    }
+   ],
+   "directors": 3,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 7310675,
+   "last_buy": "2026-12-16"
+  },
+  {
+   "company": "IOI PROPERTIES GROUP BERHAD",
+   "code": "5249",
+   "buys": [
+    {
+     "date": "2026-12-16",
+     "director": "DATO' LEE YEOW SENG",
+     "qty": 3000000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3735794"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "DATO' LEE YEOW CHOR",
+     "qty": 392100,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3735143"
+    },
+    {
+     "date": "2026-11-25",
+     "director": "DATO' LEE YEOW CHOR",
+     "qty": 500000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3728277"
+    },
+    {
+     "date": "2026-11-24",
+     "director": "DATO' LEE YEOW CHOR",
+     "qty": 100000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3727574"
+    }
+   ],
+   "directors": 2,
+   "big_buy": false,
+   "value_unknown": 4,
+   "total_rm": 0,
+   "last_buy": "2026-12-16"
+  },
+  {
+   "company": "RIVERTREE STF SYNERGIES BERHAD",
+   "code": "9776",
+   "buys": [
+    {
+     "date": "2026-12-15",
+     "director": "DATO' LEONG SAI MUN",
+     "qty": 370000,
+     "rm": 134680.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735708"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "DATO' LEONG SAI MUN",
+     "qty": 310000,
+     "rm": 112530.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732698"
+    },
+    {
+     "date": "2026-12-02",
+     "director": "DATUK FONG KIAH YEOW",
+     "qty": 500000,
+     "rm": 183500.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731816"
+    },
+    {
+     "date": "2026-11-30",
+     "director": "DATO' LEONG SAI MUN",
+     "qty": 433000,
+     "rm": 158911.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731025"
+    },
+    {
+     "date": "2026-11-27",
+     "director": "DATO' LEONG SAI MUN",
+     "qty": 455000,
+     "rm": 168350.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3730259"
+    }
+   ],
+   "directors": 2,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 757971,
+   "last_buy": "2026-12-15"
+  },
+  {
+   "company": "G3 GLOBAL BERHAD",
+   "code": "7184",
+   "buys": [
+    {
+     "date": "2026-12-15",
+     "director": "MR WAN SHAHINUR IZRAN BIN MOHAMAD SALLEH",
+     "qty": 600000,
+     "rm": 6000.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3735472"
+    },
+    {
+     "date": "2026-12-11",
+     "director": "MR WAN SHAHINUR IZRAN BIN MOHAMAD SALLEH",
+     "qty": 59100,
+     "rm": 591.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3734488"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "MR WAN SHAHINUR IZRAN BIN MOHAMAD SALLEH",
+     "qty": 59200,
+     "rm": 592.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3732849"
+    },
+    {
+     "date": "2026-12-03",
+     "director": "MR WAN SHAHINUR IZRAN BIN MOHAMAD SALLEH",
+     "qty": 229200,
+     "rm": 2292.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3732070"
+    },
+    {
+     "date": "2026-12-01",
+     "director": "MR WAN SHAHINUR IZRAN BIN MOHAMAD SALLEH",
+     "qty": 13704000,
+     "rm": 137040.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3731406"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 146515,
+   "last_buy": "2026-12-15"
+  },
+  {
+   "company": "CCK CONSOLIDATED HOLDINGS BERHAD",
+   "code": "7035",
+   "buys": [
+    {
+     "date": "2026-12-15",
+     "director": "MISS WONG SIAW WEI",
+     "qty": 10000,
+     "rm": 7050.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735436"
+    },
+    {
+     "date": "2026-12-08",
+     "director": "MR CHONG SHAW FUI",
+     "qty": 135000,
+     "rm": 97740.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3733236"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "MR CHONG SHAW FUI",
+     "qty": 150000,
+     "rm": 110550.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732830"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "MR CHONG SHAW FUI",
+     "qty": 213200,
+     "rm": 161392.4,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732416"
+    },
+    {
+     "date": "2026-12-01",
+     "director": "MR CHONG SHAW FUI",
+     "qty": 30000,
+     "rm": 22560.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731174"
+    }
+   ],
+   "directors": 2,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 399292,
+   "last_buy": "2026-12-15"
+  },
+  {
+   "company": "BINASTRA CORPORATION BERHAD",
+   "code": "7195",
+   "buys": [
+    {
+     "date": "2026-12-15",
+     "director": "MR LEE SENG YONG",
+     "qty": 72700,
+     "rm": 159336.59,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735424"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 159337,
+   "last_buy": "2026-12-15"
+  },
+  {
+   "company": "FARM PRICE HOLDINGS BERHAD",
+   "code": "0304",
+   "buys": [
+    {
+     "date": "2026-12-14",
+     "director": "MR TIONG LEE CHIAN",
+     "qty": 180000,
+     "rm": 77580.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3735233"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "MRS LIEW TSUEY ER",
+     "qty": 200000,
+     "rm": 88800.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3735232"
+    },
+    {
+     "date": "2026-12-03",
+     "director": "MRS LIEW TSUEY ER",
+     "qty": 34700,
+     "rm": 12665.5,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3732175"
+    },
+    {
+     "date": "2026-12-03",
+     "director": "MR TIONG LEE CHIAN",
+     "qty": 66000,
+     "rm": 24090.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3732173"
+    },
+    {
+     "date": "2026-11-30",
+     "director": "MRS LIEW TSUEY ER",
+     "qty": 20300,
+     "rm": 7511.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3730761"
+    },
+    {
+     "date": "2026-11-26",
+     "director": "MR TIONG LEE CHIAN",
+     "qty": 45000,
+     "rm": 16650.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3728957"
+    },
+    {
+     "date": "2026-11-26",
+     "director": "MRS LIEW TSUEY ER",
+     "qty": 30000,
+     "rm": 11100.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3728953"
+    }
+   ],
+   "directors": 2,
+   "big_buy": false,
+   "value_unknown": 0,
+   "total_rm": 238396,
+   "last_buy": "2026-12-14"
+  },
+  {
+   "company": "EPB GROUP BERHAD",
+   "code": "0317",
+   "buys": [
+    {
+     "date": "2026-12-14",
+     "director": "MR YEOH CHEE MIN",
+     "qty": 94200,
+     "rm": 19970.4,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735163"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "MADAM OOI KIM KEW",
+     "qty": 94200,
+     "rm": 19970.4,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735162"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "MADAM OOI KIM KEW",
+     "qty": 22000,
+     "rm": 4620.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732907"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "MR YEOH CHEE MIN",
+     "qty": 22000,
+     "rm": 4620.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732904"
+    }
+   ],
+   "directors": 2,
+   "big_buy": false,
+   "value_unknown": 0,
+   "total_rm": 49181,
+   "last_buy": "2026-12-14"
+  },
+  {
+   "company": "AQUAWALK GROUP BERHAD",
+   "code": "0380",
+   "buys": [
+    {
+     "date": "2026-12-14",
+     "director": "DATO' FOONG CHOONG HENG",
+     "qty": 113000,
+     "rm": 16385.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735106"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "DATO' FOONG CHOONG HENG",
+     "qty": 500000,
+     "rm": 75000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734339"
+    },
+    {
+     "date": "2026-12-03",
+     "director": "DATO' FOONG CHOONG HENG",
+     "qty": 861700,
+     "rm": 112021.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732180"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 203406,
+   "last_buy": "2026-12-14"
+  },
+  {
+   "company": "ECOFIRST CONSOLIDATED BHD",
+   "code": "3557",
+   "buys": [
+    {
+     "date": "2026-12-14",
+     "director": "MR CHEW HIAN TAT",
+     "qty": 180000,
+     "rm": 58500.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735060"
+    },
+    {
+     "date": "2026-12-09",
+     "director": "MR CHEW HIAN TAT",
+     "qty": 460000,
+     "rm": 149500.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3733675"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "MR CHEW HIAN TAT",
+     "qty": 300000,
+     "rm": 100500.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732887"
+    },
+    {
+     "date": "2026-12-03",
+     "director": "MR CHEW HIAN TAT",
+     "qty": 410000,
+     "rm": 137350.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731948"
+    },
+    {
+     "date": "2026-11-23",
+     "director": "MR CHEW HIAN TAT",
+     "qty": 1900000,
+     "rm": 636500.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3727045"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 1082350,
+   "last_buy": "2026-12-14"
+  },
+  {
+   "company": "KEYFIELD INTERNATIONAL BERHAD",
+   "code": "5321",
+   "buys": [
+    {
+     "date": "2026-12-14",
+     "director": "DATO' KEE CHIT HUEI",
+     "qty": 65000,
+     "rm": 88855.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3735040"
+    },
+    {
+     "date": "2026-11-27",
+     "director": "DATO' KEE CHIT HUEI",
+     "qty": 50000,
+     "rm": 68350.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3730091"
+    },
+    {
+     "date": "2026-11-25",
+     "director": "DATO' KEE CHIT HUEI",
+     "qty": 90200,
+     "rm": 123510.86,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3728615"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 280716,
+   "last_buy": "2026-12-14"
+  },
+  {
+   "company": "OSK HOLDINGS BERHAD",
+   "code": "5053",
+   "buys": [
+    {
+     "date": "2026-12-14",
+     "director": "TAN SRI ONG LEONG HUAT @ WONG JOO HWA",
+     "qty": 191700,
+     "rm": 286188.93,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3734988"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "MR ONG JU YAN",
+     "qty": 500000,
+     "rm": 775000.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3734080"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "TAN SRI ONG LEONG HUAT @ WONG JOO HWA",
+     "qty": 200000,
+     "rm": 302360.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3734079"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "MR ONG JU YAN",
+     "qty": 41200,
+     "rm": 64684.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3732855"
+    },
+    {
+     "date": "2026-12-03",
+     "director": "MR ONG JU YAN",
+     "qty": 40100,
+     "rm": 62957.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3731943"
+    }
+   ],
+   "directors": 2,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 1491190,
+   "last_buy": "2026-12-14"
+  },
+  {
+   "company": "SUMISAUJANA GROUP BERHAD",
+   "code": "0349",
+   "buys": [
+    {
+     "date": "2026-12-14",
+     "director": "DATO' TOH CHEE SENG",
+     "qty": 700000,
+     "rm": 63700.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734923"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "ENCIK RAMLI BIN MOHAMAD",
+     "qty": 50000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3734921"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "DATO' TOH CHEE SENG",
+     "qty": 200000,
+     "rm": 18000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734016"
+    },
+    {
+     "date": "2026-12-09",
+     "director": "DATO' TOH CHEE SENG",
+     "qty": 200000,
+     "rm": 18000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3733694"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "ENCIK NORAZLAM BIN NORBI",
+     "qty": 1000000,
+     "rm": 90000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732874"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "ENCIK RAMLI BIN MOHAMAD",
+     "qty": 1000000,
+     "rm": 90000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732875"
+    }
+   ],
+   "directors": 3,
+   "big_buy": false,
+   "value_unknown": 1,
+   "total_rm": 279700,
+   "last_buy": "2026-12-14"
+  },
+  {
+   "company": "EASTERN & ORIENTAL BERHAD",
+   "code": "3417",
+   "buys": [
+    {
+     "date": "2026-12-14",
+     "director": "DATO' TEE ENG SENG",
+     "qty": 1150000,
+     "rm": 818800.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734869"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "DATO\u2019 SERI TEE ENG HO",
+     "qty": 1150000,
+     "rm": 818800.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734865"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "DATO\u2019 SERI TEE ENG HO",
+     "qty": 650000,
+     "rm": 464750.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734832"
+    },
+    {
+     "date": "2026-12-14",
+     "director": "DATO' TEE ENG SENG",
+     "qty": 650000,
+     "rm": 464750.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734828"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "DATO\u2019 SERI TEE ENG HO",
+     "qty": 650000,
+     "rm": 464100.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732794"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "DATO' TEE ENG SENG",
+     "qty": 650000,
+     "rm": 464100.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732791"
+    },
+    {
+     "date": "2026-11-30",
+     "director": "DATO' TEE ENG SENG",
+     "qty": 1100000,
+     "rm": 785400.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3730460"
+    },
+    {
+     "date": "2026-11-30",
+     "director": "DATO\u2019 SERI TEE ENG HO",
+     "qty": 1100000,
+     "rm": 785400.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3730456"
+    },
+    {
+     "date": "2026-11-23",
+     "director": "DATO\u2019 SERI TEE ENG HO",
+     "qty": 900000,
+     "rm": 645300.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3726861"
+    },
+    {
+     "date": "2026-11-23",
+     "director": "DATO' TEE ENG SENG",
+     "qty": 900000,
+     "rm": 645300.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3726862"
+    }
+   ],
+   "directors": 2,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 6356700,
+   "last_buy": "2026-12-14"
+  },
+  {
+   "company": "WTS CAPITAL BERHAD",
+   "code": "0050",
+   "buys": [
+    {
+     "date": "2026-12-11",
+     "director": "DR LOW MIN YEW",
+     "qty": 2100000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3734523"
+    },
+    {
+     "date": "2026-12-11",
+     "director": "DATUK WIRA LIM YING RAN",
+     "qty": 2100000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3734520"
+    },
+    {
+     "date": "2026-12-08",
+     "director": "DR LOW MIN YEW",
+     "qty": 3236600,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3733381"
+    },
+    {
+     "date": "2026-12-08",
+     "director": "DATUK WIRA LIM YING RAN",
+     "qty": 3236600,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3733379"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "DATUK WIRA LIM YING RAN",
+     "qty": 3000000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3732756"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "DR LOW MIN YEW",
+     "qty": 3000000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3732752"
+    }
+   ],
+   "directors": 2,
+   "big_buy": false,
+   "value_unknown": 6,
+   "total_rm": 0,
+   "last_buy": "2026-12-11"
+  },
+  {
+   "company": "INSIGHTS ANALYTICS BERHAD",
+   "code": "0376",
+   "buys": [
+    {
+     "date": "2026-12-11",
+     "director": "DR WEE KHIAM HUI",
+     "qty": 350000,
+     "rm": 264250.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734416"
+    },
+    {
+     "date": "2026-12-10",
+     "director": "DR WEE KHIAM HUI",
+     "qty": 667300,
+     "rm": 510484.5,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734009"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "DR WEE KHIAM HUI",
+     "qty": 565300,
+     "rm": 455066.5,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732783"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 1229801,
+   "last_buy": "2026-12-11"
+  },
+  {
+   "company": "CYBERJAYA EDUCATION GROUP BERHAD",
+   "code": "5166",
+   "buys": [
+    {
+     "date": "2026-12-10",
+     "director": "MR MAHA RAMANATHAN PALAN",
+     "qty": 560000,
+     "rm": 999040.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3734067"
+    },
+    {
+     "date": "2026-12-09",
+     "director": "MR MAHA RAMANATHAN PALAN",
+     "qty": 80000,
+     "rm": 146160.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3733750"
+    },
+    {
+     "date": "2026-12-08",
+     "director": "MR MAHA RAMANATHAN PALAN",
+     "qty": 105000,
+     "rm": 192465.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3733244"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "MR MAHA RAMANATHAN PALAN",
+     "qty": 26500,
+     "rm": 48786.5,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732952"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "MR MAHA RAMANATHAN PALAN",
+     "qty": 259400,
+     "rm": 434495.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732453"
+    },
+    {
+     "date": "2026-11-30",
+     "director": "MR MAHA RAMANATHAN PALAN",
+     "qty": 96800,
+     "rm": 151492.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3730762"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 1972438,
+   "last_buy": "2026-12-10"
+  },
+  {
+   "company": "SMILE-LINK HEALTHCARE GLOBAL BERHAD",
+   "code": "03023",
+   "buys": [
+    {
+     "date": "2026-12-08",
+     "director": "DATIN WONG CHIEN YUE",
+     "qty": 50000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3733327"
+    },
+    {
+     "date": "2026-12-08",
+     "director": "DATO' DR WONG RUEN YUAN",
+     "qty": 50000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3733325"
+    },
+    {
+     "date": "2026-12-02",
+     "director": "DATO' DR WONG RUEN YUAN",
+     "qty": 500000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3731602"
+    },
+    {
+     "date": "2026-12-02",
+     "director": "DATIN WONG CHIEN YUE",
+     "qty": 500000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3731599"
+    }
+   ],
+   "directors": 2,
+   "big_buy": false,
+   "value_unknown": 4,
+   "total_rm": 0,
+   "last_buy": "2026-12-08"
+  },
+  {
+   "company": "AME ELITE CONSORTIUM BERHAD",
+   "code": "5293",
+   "buys": [
+    {
+     "date": "2026-12-08",
+     "director": "MR TAN TECK ENG",
+     "qty": 57000,
+     "rm": 72726.3,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3733247"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "MR CHANG TIAN KWANG",
+     "qty": 20200,
+     "rm": 25146.98,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3733061"
+    },
+    {
+     "date": "2026-12-07",
+     "director": "MR TAN TECK ENG",
+     "qty": 100000,
+     "rm": 130000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3733056"
+    }
+   ],
+   "directors": 2,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 227873,
+   "last_buy": "2026-12-08"
+  },
+  {
+   "company": "OASIS HOME HOLDING BERHAD",
+   "code": "0357",
+   "buys": [
+    {
+     "date": "2026-12-04",
+     "director": "DATUK TEOH YEE SEANG",
+     "qty": 201000,
+     "rm": 71355.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3732669"
+    },
+    {
+     "date": "2026-12-04",
+     "director": "DATIN TANG JING WEN",
+     "qty": 8189000,
+     "rm": 2948040.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3732670"
+    }
+   ],
+   "directors": 2,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 3019395,
+   "last_buy": "2026-12-04"
+  },
+  {
+   "company": "ICENTS GROUP HOLDINGS BERHAD",
+   "code": "0366",
+   "buys": [
+    {
+     "date": "2026-12-03",
+     "director": "MR FOO SIANG LENG",
+     "qty": 200000,
+     "rm": 111320.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3732260"
+    },
+    {
+     "date": "2026-12-03",
+     "director": "IR TS. ONG MUM FEI",
+     "qty": 52000,
+     "rm": 29369.6,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3732258"
+    }
+   ],
+   "directors": 2,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 140690,
+   "last_buy": "2026-12-03"
+  },
+  {
+   "company": "HEITECH PADU BERHAD",
+   "code": "5028",
+   "buys": [
+    {
+     "date": "2026-12-03",
+     "director": "DATO' SANDRARUBEN A/L NEELAMAGHAM",
+     "qty": 282100,
+     "rm": 242888.1,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3732036"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 242888,
+   "last_buy": "2026-12-03"
+  },
+  {
+   "company": "NEXGRAM HOLDINGS BERHAD",
+   "code": "0096",
+   "buys": [
+    {
+     "date": "2026-12-03",
+     "director": "DATO' CHAN CHEE YAN",
+     "qty": 4033000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3731892"
+    },
+    {
+     "date": "2026-11-27",
+     "director": "MR CHEANG SOON SIANG",
+     "qty": 240000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3729805"
+    }
+   ],
+   "directors": 2,
+   "big_buy": false,
+   "value_unknown": 2,
+   "total_rm": 0,
+   "last_buy": "2026-12-03"
+  },
+  {
+   "company": "SENG FONG HOLDINGS BERHAD",
+   "code": "5308",
+   "buys": [
+    {
+     "date": "2026-12-01",
+     "director": "MR ER HOCK LAI",
+     "qty": 150700,
+     "rm": 109186.52,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731350"
+    },
+    {
+     "date": "2026-11-30",
+     "director": "MR ER HOCK LAI",
+     "qty": 152500,
+     "rm": 107764.43,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3730731"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 216951,
+   "last_buy": "2026-12-01"
+  },
+  {
+   "company": "SUPERCOMNET TECHNOLOGIES BERHAD",
+   "code": "0001",
+   "buys": [
+    {
+     "date": "2026-12-01",
+     "director": "MR HSUEH, CHIH-YU",
+     "qty": 100000,
+     "rm": 44000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731308"
+    },
+    {
+     "date": "2026-12-01",
+     "director": "MR WU, CHUNG-JUNG",
+     "qty": 100000,
+     "rm": 44000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731309"
+    },
+    {
+     "date": "2026-12-01",
+     "director": "MR SHIUE, JONG-ZONE A.K.A. JAMES SHIUE",
+     "qty": 100000,
+     "rm": 44000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731304"
+    },
+    {
+     "date": "2026-12-01",
+     "director": "MADAM WU, HUEI-CHUNG",
+     "qty": 100000,
+     "rm": 44000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3731303"
+    }
+   ],
+   "directors": 4,
+   "big_buy": false,
+   "value_unknown": 0,
+   "total_rm": 176000,
+   "last_buy": "2026-12-01"
+  },
+  {
+   "company": "ITMAX SYSTEM BERHAD",
+   "code": "5309",
+   "buys": [
+    {
+     "date": "2026-11-30",
+     "director": "TAN SRI DATO' DR TAN BOON HOCK",
+     "qty": 5800,
+     "rm": 24102.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3730855"
+    },
+    {
+     "date": "2026-11-30",
+     "director": "MR TAN WEI LUN",
+     "qty": 5800,
+     "rm": 24102.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3730853"
+    },
+    {
+     "date": "2026-11-27",
+     "director": "MR TAN WEI LUN",
+     "qty": 108300,
+     "rm": 445957.74,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3730115"
+    },
+    {
+     "date": "2026-11-27",
+     "director": "TAN SRI DATO' DR TAN BOON HOCK",
+     "qty": 108300,
+     "rm": 445957.74,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3730116"
+    }
+   ],
+   "directors": 2,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 940119,
+   "last_buy": "2026-11-30"
+  },
+  {
+   "company": "CBH ENGINEERING HOLDING BERHAD",
+   "code": "0339",
+   "buys": [
+    {
+     "date": "2026-11-30",
+     "director": "MR CHEAH BOON HUAT",
+     "qty": 600000,
+     "rm": 0.0,
+     "rm_basis": "unknown",
+     "type": "Acquired",
+     "id": "3730814"
+    },
+    {
+     "date": "2026-11-30",
+     "director": "MR CHEAH BOON HWA",
+     "qty": 100000,
+     "rm": 47500.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3730813"
+    },
+    {
+     "date": "2026-11-25",
+     "director": "MR CHEAH MIN HENG",
+     "qty": 50000,
+     "rm": 29750.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3728347"
+    },
+    {
+     "date": "2026-11-25",
+     "director": "MR CHEAH BOON HWA",
+     "qty": 100000,
+     "rm": 56500.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3728345"
+    },
+    {
+     "date": "2026-11-23",
+     "director": "MR CHEAH MIN HENG",
+     "qty": 150000,
+     "rm": 98250.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3727106"
+    },
+    {
+     "date": "2026-11-23",
+     "director": "MR CHEAH BOON HWA",
+     "qty": 250000,
+     "rm": 166250.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3727103"
+    },
+    {
+     "date": "2026-11-23",
+     "director": "MR CHEAH BOON HUAT",
+     "qty": 300000,
+     "rm": 198000.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3727100"
+    }
+   ],
+   "directors": 3,
+   "big_buy": true,
+   "value_unknown": 1,
+   "total_rm": 596250,
+   "last_buy": "2026-11-30"
+  },
+  {
+   "company": "SOUTHERN SCORE BUILDERS BERHAD",
+   "code": "0045",
+   "buys": [
+    {
+     "date": "2026-11-30",
+     "director": "MR GAN YEE HIN",
+     "qty": 1546800,
+     "rm": 698380.2,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3730750"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 698380,
+   "last_buy": "2026-11-30"
+  },
+  {
+   "company": "MI TECHNOVATION BERHAD",
+   "code": "5286",
+   "buys": [
+    {
+     "date": "2026-11-30",
+     "director": "MR OH KUANG ENG",
+     "qty": 100000,
+     "rm": 513200.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3730506"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 513200,
+   "last_buy": "2026-11-30"
+  },
+  {
+   "company": "CYPARK RESOURCES BERHAD",
+   "code": "5184",
+   "buys": [
+    {
+     "date": "2026-11-30",
+     "director": "ENCIK MUHAMMAD ASHRAF BIN MUHAMMAD AMIR",
+     "qty": 2200000,
+     "rm": 1397500.0,
+     "rm_basis": "total",
+     "type": "Acquired",
+     "id": "3730469"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 1397500,
+   "last_buy": "2026-11-30"
+  },
+  {
+   "company": "FOUNDPAC GROUP BERHAD",
+   "code": "5277",
+   "buys": [
+    {
+     "date": "2026-11-27",
+     "director": "MR LEE CHUN WAH",
+     "qty": 500000,
+     "rm": 165000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3729810"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 165000,
+   "last_buy": "2026-11-27"
+  },
+  {
+   "company": "LEONG HUP INTERNATIONAL BERHAD",
+   "code": "6633",
+   "buys": [
+    {
+     "date": "2026-11-26",
+     "director": "MR LAU JOO HAN",
+     "qty": 100000,
+     "rm": 72000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3729431"
+    },
+    {
+     "date": "2026-11-26",
+     "director": "DATUK LAU JOO HONG",
+     "qty": 100000,
+     "rm": 72000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3729428"
+    }
+   ],
+   "directors": 2,
+   "big_buy": false,
+   "value_unknown": 0,
+   "total_rm": 144000,
+   "last_buy": "2026-11-26"
+  },
+  {
+   "company": "PESONA METRO HOLDINGS BERHAD",
+   "code": "8311",
+   "buys": [
+    {
+     "date": "2026-11-26",
+     "director": "MR WIE HOCK KIONG",
+     "qty": 1000000,
+     "rm": 425000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3729213"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 425000,
+   "last_buy": "2026-11-26"
+  },
+  {
+   "company": "RAMSSOL GROUP BERHAD",
+   "code": "0236",
+   "buys": [
+    {
+     "date": "2026-11-26",
+     "director": "DATUK WIRA TAN CHEE SENG",
+     "qty": 1166800,
+     "rm": 904270.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3729179"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 904270,
+   "last_buy": "2026-11-26"
+  },
+  {
+   "company": "EI POWER BERHAD",
+   "code": "0453",
+   "buys": [
+    {
+     "date": "2026-11-25",
+     "director": "SHARON MAK MAY CHENG",
+     "qty": 500000,
+     "rm": 305000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3728380"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 305000,
+   "last_buy": "2026-11-25"
+  },
+  {
+   "company": "AURO HOLDINGS BERHAD",
+   "code": "5025",
+   "buys": [
+    {
+     "date": "2026-11-24",
+     "director": "DATO' TAN LIK HOUE",
+     "qty": 2300000,
+     "rm": 276000.0,
+     "rm_basis": "per-share",
+     "type": "Acquired",
+     "id": "3727534"
+    }
+   ],
+   "directors": 1,
+   "big_buy": true,
+   "value_unknown": 0,
+   "total_rm": 276000,
+   "last_buy": "2026-11-24"
+  }
+ ]
+}
