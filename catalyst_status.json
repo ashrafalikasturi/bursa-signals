@@ -1,0 +1,99 @@
+{
+ "updated_utc": "2026-12-23T17:52:02Z",
+ "ok_signature": {
+  "bernama": true,
+  "businesstoday": true,
+  "focusmalaysia": true,
+  "gnews: EPF OR KWAP OR PNB stake Bhd": true,
+  "gnews: acquire stake Bhd premium": true,
+  "gnews: mandatory general offer Bhd": true,
+  "gnews: return to profit Bhd": true,
+  "gnews: share sale agreement Bhd": true,
+  "gnews: wins contract Bhd": true,
+  "klse_screener": true,
+  "malaymail": true,
+  "thesun": true
+ },
+ "sources": {
+  "gnews: share sale agreement Bhd": {
+   "ok": true,
+   "items": 3,
+   "candidates": 0,
+   "note": ""
+  },
+  "gnews: acquire stake Bhd premium": {
+   "ok": true,
+   "items": 2,
+   "candidates": 1,
+   "note": ""
+  },
+  "gnews: mandatory general offer Bhd": {
+   "ok": true,
+   "items": 4,
+   "candidates": 0,
+   "note": ""
+  },
+  "gnews: wins contract Bhd": {
+   "ok": true,
+   "items": 0,
+   "candidates": 0,
+   "note": "no items"
+  },
+  "gnews: return to profit Bhd": {
+   "ok": true,
+   "items": 0,
+   "candidates": 0,
+   "note": "no items"
+  },
+  "gnews: EPF OR KWAP OR PNB stake Bhd": {
+   "ok": true,
+   "items": 5,
+   "candidates": 1,
+   "note": ""
+  },
+  "bernama": {
+   "ok": true,
+   "items": 10,
+   "candidates": 0,
+   "note": ""
+  },
+  "businesstoday": {
+   "ok": true,
+   "items": 20,
+   "candidates": 3,
+   "note": ""
+  },
+  "focusmalaysia": {
+   "ok": true,
+   "items": 10,
+   "candidates": 0,
+   "note": ""
+  },
+  "malaymail": {
+   "ok": true,
+   "items": 50,
+   "candidates": 0,
+   "note": ""
+  },
+  "thesun": {
+   "ok": true,
+   "items": 10,
+   "candidates": 0,
+   "note": ""
+  },
+  "klse_screener": {
+   "ok": true,
+   "items": 30,
+   "candidates": 0,
+   "note": ""
+  }
+ },
+ "found_this_run": 5,
+ "new_this_run": 3,
+ "seen_again": 2,
+ "log_items": 105,
+ "all_sources_failed": false,
+ "code_total": 105,
+ "code_unmatched": 12,
+ "code_unmatched_pct": 11.4
+}
