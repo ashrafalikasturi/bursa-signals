@@ -3,6 +3,46 @@
  "note": "append-only catalyst log; research only, never orders",
  "items": [
   {
+   "id": "0f8ff7aded49d38e",
+   "first_seen_utc": "2026-12-24T12:49:08Z",
+   "last_seen_utc": "2026-12-24",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/12/24/mn-holdings-secure-rm161-million-tnb-contracts-for-power-infrastructure-upgrades-in-kl-johor/?utm_source=rss&utm_medium=rss&utm_campaign=mn-holdings-secure-rm161-million-tnb-contracts-for-power-infrastructure-upgrades-in-kl-johor",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/12/24/mn-holdings-secure-rm161-million-tnb-contracts-for-power-infrastructure-upgrades-in-kl-johor/?utm_source=rss&utm_medium=rss&utm_campaign=mn-holdings-secure-rm161-million-tnb-contracts-for-power-infrastructure-upgrades-in-kl-johor"
+   ],
+   "headline": "MN Holdings Secure RM161 Million TNB Contracts For Power Infrastructure Upgrades In KL, Johor",
+   "published": "2026-12-24T11:15:09Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "MN Holdings Bhd",
+   "code": "0245",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 161.0,
+   "last_close_rm": null,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM161m",
+   "status": "new",
+   "raw_snippet": "MN Holdings Bhd has secured two contracts worth a combined RM160.99 million from Tenaga Nasional Bhd (TNB) for high-voltage power infrastructure upgrading and rehabilitation works in Kuala Lumpur and Johor. The contracts were awarded to its wholly-owned subsidiary, MN Utilities Engineering Sdn Bhd (",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 161.0,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
    "id": "65b9f578a8cd69bf",
    "first_seen_utc": "2026-12-23T17:52:02Z",
    "last_seen_utc": "2026-12-23",
@@ -31,7 +71,7 @@
    "premium_stated_pct": null,
    "confidence": "medium",
    "why": "contract/order win, RM96m",
-   "status": "new",
+   "status": "ongoing",
    "raw_snippet": "Critical Holdings Bhd has secured contracts worth approximately RM96.2 million to undertake cleanroom installation and engineering works for a medical technology manufacturing facility in Malaysia. The company said its wholly-owned subsidiary had been awarded the contracts by a leading Malaysian con",
    "rank_inputs": {
     "type_weight": 3,
@@ -71,7 +111,7 @@
    "premium_stated_pct": null,
    "confidence": "low",
    "why": "stake deal but no price per share in the text",
-   "status": "new",
+   "status": "ongoing",
    "raw_snippet": "Big Caring Group Bhd (BCG) is set to acquire the remaining 40% equity interest in Yanling Holdings Sdn Bhd for RM162.13 million following the exercise of a put option by the company’s two minority shareholders. The pharmacy retailer said Goh Ching Yang and Sin Laik Choo had exercised their contractu",
    "rank_inputs": {
     "type_weight": 4,
@@ -111,7 +151,7 @@
    "premium_stated_pct": null,
    "confidence": "medium",
    "why": "contract/order win, RM23m",
-   "status": "new",
+   "status": "ongoing",
    "raw_snippet": "Inta Bina Group has announced that it secured its first data center project: a subcontract worth RM23.69 million for underground services at a hyperscale data center in Bandar Springhill, Port Dickson, Negeri Sembilan. The contract was awarded by Gamuda Engineering Sdn. Bhd to its wholly owned subsi",
    "rank_inputs": {
     "type_weight": 3,

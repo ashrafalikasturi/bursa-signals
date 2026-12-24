@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-23T17:52:02Z",
+ "updated_utc": "2026-12-24T12:49:08Z",
  "ok_signature": {
   "bernama": true,
   "businesstoday": true,
@@ -17,21 +17,21 @@
  "sources": {
   "gnews: share sale agreement Bhd": {
    "ok": true,
-   "items": 3,
+   "items": 4,
    "candidates": 0,
    "note": ""
   },
   "gnews: acquire stake Bhd premium": {
    "ok": true,
-   "items": 2,
-   "candidates": 1,
+   "items": 5,
+   "candidates": 0,
    "note": ""
   },
   "gnews: mandatory general offer Bhd": {
    "ok": true,
-   "items": 4,
+   "items": 0,
    "candidates": 0,
-   "note": ""
+   "note": "no items"
   },
   "gnews: wins contract Bhd": {
    "ok": true,
@@ -47,8 +47,8 @@
   },
   "gnews: EPF OR KWAP OR PNB stake Bhd": {
    "ok": true,
-   "items": 5,
-   "candidates": 1,
+   "items": 3,
+   "candidates": 0,
    "note": ""
   },
   "bernama": {
@@ -60,7 +60,7 @@
   "businesstoday": {
    "ok": true,
    "items": 20,
-   "candidates": 3,
+   "candidates": 1,
    "note": ""
   },
   "focusmalaysia": {
@@ -88,12 +88,12 @@
    "note": ""
   }
  },
- "found_this_run": 5,
- "new_this_run": 3,
- "seen_again": 2,
- "log_items": 105,
+ "found_this_run": 1,
+ "new_this_run": 1,
+ "seen_again": 0,
+ "log_items": 106,
  "all_sources_failed": false,
- "code_total": 105,
+ "code_total": 106,
  "code_unmatched": 12,
- "code_unmatched_pct": 11.4
+ "code_unmatched_pct": 11.3
 }
