@@ -3,6 +3,128 @@
  "note": "append-only catalyst log; research only, never orders",
  "items": [
   {
+   "id": "fab9d5a7fa29619a",
+   "first_seen_utc": "2026-12-24T17:40:05Z",
+   "last_seen_utc": "2026-12-24",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/12/24/warisan-tc-to-sell-50-stake-in-wacoal-to-japanese-partner-for-rm20-million/?utm_source=rss&utm_medium=rss&utm_campaign=warisan-tc-to-sell-50-stake-in-wacoal-to-japanese-partner-for-rm20-million",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/12/24/warisan-tc-to-sell-50-stake-in-wacoal-to-japanese-partner-for-rm20-million/?utm_source=rss&utm_medium=rss&utm_campaign=warisan-tc-to-sell-50-stake-in-wacoal-to-japanese-partner-for-rm20-million"
+   ],
+   "headline": "Warisan TC To Sell 50% Stake In Wacoal To Japanese Partner For RM20 Million",
+   "published": "2026-12-24T14:27:45Z",
+   "type": "deal_premium",
+   "tag": null,
+   "company_name": "Warisan TC Holdings Bhd",
+   "code": null,
+   "on_shariah_list": null,
+   "deal_price_rm": null,
+   "stake_pct": 50.0,
+   "shares_m": null,
+   "deal_value_rm_m": 20.0,
+   "contract_value_rm_m": null,
+   "last_close_rm": null,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "low",
+   "why": "stake deal but no price per share in the text",
+   "status": "new",
+   "raw_snippet": "Warisan TC Holdings Bhd (WTCH) has proposed to dispose of its entire 50% equity interest in Wacoal Malaysia Sdn Bhd to its Japanese joint venture partner, Wacoal Corp, for a cash consideration of RM20.02 million. The company said it entered into a Heads of Agreement (HOA) with Wacoal Corp for the pr",
+   "rank_inputs": {
+    "type_weight": 4,
+    "size_kind": "deal_value_rm_m",
+    "size_value": 20.0,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "unmatched: best 4057 0.81"
+  },
+  {
+   "id": "1f995629fc19a55e",
+   "first_seen_utc": "2026-12-24T17:40:05Z",
+   "last_seen_utc": "2026-12-24",
+   "source": "google_news",
+   "sources": [
+    "google_news",
+    "businesstoday"
+   ],
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdDJlUGd1aFlKQXd4S1N0QWMzMFB5RURfNkhUanBlLVAxby0tUWpWOWk1bTY3b2RLSDVUeFFGODdUX3JWVWFTYVlTTTBCZ25zd3lWSUNwSHFmMFozMG5UaEl3alNqM294elVrUnQzNkV5UTdWS3lOZ0M3cnlUTFBJUWNHdGlCTnJJWjc0R1FSTTZfXzQ1RXpGdExPMl9PanIyQUk3dnNIVTRJeTZuTHQ4ZFg4UHVwWkFwbWx3TjU3NmVoNEFp?oc=5",
+   "urls": [
+    "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdDJlUGd1aFlKQXd4S1N0QWMzMFB5RURfNkhUanBlLVAxby0tUWpWOWk1bTY3b2RLSDVUeFFGODdUX3JWVWFTYVlTTTBCZ25zd3lWSUNwSHFmMFozMG5UaEl3alNqM294elVrUnQzNkV5UTdWS3lOZ0M3cnlUTFBJUWNHdGlCTnJJWjc0R1FSTTZfXzQ1RXpGdExPMl9PanIyQUk3dnNIVTRJeTZuTHQ4ZFg4UHVwWkFwbWx3TjU3NmVoNEFp?oc=5",
+    "https://www.businesstoday.com.my/2026/12/24/eta-group-clinches-rm175-million-contract-to-build-industrial-facilities-in-klang/?utm_source=rss&utm_medium=rss&utm_campaign=eta-group-clinches-rm175-million-contract-to-build-industrial-facilities-in-klang"
+   ],
+   "headline": "ETA Group Clinches RM175 Million Contract To Build Industrial Facilities In Klang",
+   "published": "2026-12-24T14:34:33Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "ETA Group Bhd",
+   "code": "9946",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 175.0,
+   "last_close_rm": null,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM175m",
+   "status": "new",
+   "raw_snippet": "ETA Group Clinches RM175 Million Contract To Build Industrial Facilities In Klang",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 175.0,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
+   "id": "0cf41f37c6001e7d",
+   "first_seen_utc": "2026-12-24T17:40:05Z",
+   "last_seen_utc": "2026-12-24",
+   "source": "businesstoday",
+   "sources": [
+    "businesstoday"
+   ],
+   "url": "https://www.businesstoday.com.my/2026/12/24/mm-computer-secures-rm10-million-device-leasing-contract-from-a-glc/?utm_source=rss&utm_medium=rss&utm_campaign=mm-computer-secures-rm10-million-device-leasing-contract-from-a-glc",
+   "urls": [
+    "https://www.businesstoday.com.my/2026/12/24/mm-computer-secures-rm10-million-device-leasing-contract-from-a-glc/?utm_source=rss&utm_medium=rss&utm_campaign=mm-computer-secures-rm10-million-device-leasing-contract-from-a-glc"
+   ],
+   "headline": "MM Computer Secures RM10 Million Device Leasing Contract From A GLC",
+   "published": "2026-12-24T14:44:47Z",
+   "type": "contract",
+   "tag": null,
+   "company_name": "Solution Group Bhd",
+   "code": "0093",
+   "on_shariah_list": true,
+   "deal_price_rm": null,
+   "stake_pct": null,
+   "shares_m": null,
+   "deal_value_rm_m": null,
+   "contract_value_rm_m": 10.0,
+   "last_close_rm": null,
+   "premium_pct": null,
+   "premium_stated_pct": null,
+   "confidence": "medium",
+   "why": "contract/order win, RM10m",
+   "status": "new",
+   "raw_snippet": "MM Computer Systems Berhad has secured a Letter of Acceptance (LOA) worth RM10 million through its wholly-owned subsidiary, Micro Technology Solution Sdn Bhd (MTS), from Customer A, a government-linked corporation and agency. This leasing-based arrangement provides MMCS with a stream of recurring re",
+   "rank_inputs": {
+    "type_weight": 3,
+    "size_kind": "contract_value_rm_m",
+    "size_value": 10.0,
+    "offer_price_rm": null,
+    "exchange_confirmed": false
+   },
+   "code_match": "name"
+  },
+  {
    "id": "0f8ff7aded49d38e",
    "first_seen_utc": "2026-12-24T12:49:08Z",
    "last_seen_utc": "2026-12-24",
