@@ -31,7 +31,7 @@
    "premium_stated_pct": null,
    "confidence": "low",
    "why": "stake deal but no price per share in the text",
-   "status": "new",
+   "status": "ongoing",
    "raw_snippet": "Warisan TC Holdings Bhd (WTCH) has proposed to dispose of its entire 50% equity interest in Wacoal Malaysia Sdn Bhd to its Japanese joint venture partner, Wacoal Corp, for a cash consideration of RM20.02 million. The company said it entered into a Heads of Agreement (HOA) with Wacoal Corp for the pr",
    "rank_inputs": {
     "type_weight": 4,
@@ -45,7 +45,7 @@
   {
    "id": "1f995629fc19a55e",
    "first_seen_utc": "2026-12-24T17:40:05Z",
-   "last_seen_utc": "2026-12-24",
+   "last_seen_utc": "2026-12-25",
    "source": "google_news",
    "sources": [
     "google_news",
@@ -73,7 +73,7 @@
    "premium_stated_pct": null,
    "confidence": "medium",
    "why": "contract/order win, RM175m",
-   "status": "new",
+   "status": "ongoing",
    "raw_snippet": "ETA Group Clinches RM175 Million Contract To Build Industrial Facilities In Klang",
    "rank_inputs": {
     "type_weight": 3,
@@ -113,7 +113,7 @@
    "premium_stated_pct": null,
    "confidence": "medium",
    "why": "contract/order win, RM10m",
-   "status": "new",
+   "status": "ongoing",
    "raw_snippet": "MM Computer Systems Berhad has secured a Letter of Acceptance (LOA) worth RM10 million through its wholly-owned subsidiary, Micro Technology Solution Sdn Bhd (MTS), from Customer A, a government-linked corporation and agency. This leasing-based arrangement provides MMCS with a stream of recurring re",
    "rank_inputs": {
     "type_weight": 3,
@@ -153,7 +153,7 @@
    "premium_stated_pct": null,
    "confidence": "medium",
    "why": "contract/order win, RM161m",
-   "status": "new",
+   "status": "ongoing",
    "raw_snippet": "MN Holdings Bhd has secured two contracts worth a combined RM160.99 million from Tenaga Nasional Bhd (TNB) for high-voltage power infrastructure upgrading and rehabilitation works in Kuala Lumpur and Johor. The contracts were awarded to its wholly-owned subsidiary, MN Utilities Engineering Sdn Bhd (",
    "rank_inputs": {
     "type_weight": 3,
