@@ -1,5 +1,5 @@
 {
- "updated_utc": "2026-12-25T17:39:50Z",
+ "updated_utc": "2026-12-26T16:49:40Z",
  "ok_signature": {
   "bernama": true,
   "businesstoday": true,
@@ -17,8 +17,8 @@
  "sources": {
   "gnews: share sale agreement Bhd": {
    "ok": true,
-   "items": 4,
-   "candidates": 1,
+   "items": 2,
+   "candidates": 0,
    "note": ""
   },
   "gnews: acquire stake Bhd premium": {
@@ -88,9 +88,9 @@
    "note": ""
   }
  },
- "found_this_run": 1,
+ "found_this_run": 0,
  "new_this_run": 0,
- "seen_again": 1,
+ "seen_again": 0,
  "log_items": 109,
  "all_sources_failed": false,
  "code_total": 109,
